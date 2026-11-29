@@ -1,0 +1,138 @@
+{
+  "run_at": "2026-11-29T21:05:44.661Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "AuDHD means masking twice. Hiding autistic traits to pass in ADHD spaces. Suppressing the ADHD chaos to pass in autistic ones. Perpetually half-right in both. That's not a you problem. That's the double mask.",
+      "shape": "validation",
+      "rationale": "Names the specific 'half-right in both' experience AuDHD people describe but rarely see reflected back. The double-mask framing is precise and community-sourced, not invented here.",
+      "source_url": "https://www.psychotherapynetworker.org/article/the-audhd-paradox/",
+      "sensitivity_flag": null,
+      "id": "2026-11-29T21-05-44-01",
+      "status": "draft",
+      "char_count": 208,
+      "over_limit": false
+    },
+    {
+      "text": "If you're AuDHD: which mask weighs more — the one you perform in autistic spaces, or the one in ADHD spaces? Where does the heavier performance happen?",
+      "shape": "question",
+      "rationale": "Turns the double-mask tension into a low-barrier direct question. Invites specific personal reflection rather than broad agreement, and surfaces an experience rarely made explicit.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-11-29T21-05-44-02",
+      "status": "draft",
+      "char_count": 151,
+      "over_limit": false
+    },
+    {
+      "text": "Autistic burnout isn't what happens when you work too hard. It's what happens when you spend years performing being someone else, and the performance finally closes.",
+      "shape": "reframe",
+      "rationale": "Replaces the 'overwork' framing with the actual mechanism — sustained performance of a different self — in language that's precise without being clinical. 'Finally closes' gives it finality without melodrama.",
+      "source_url": "https://www.sondermind.com/resources/articles-and-content/autistic-burnout-recovery/",
+      "sensitivity_flag": null,
+      "id": "2026-11-29T21-05-44-03",
+      "status": "draft",
+      "char_count": 165,
+      "over_limit": false
+    },
+    {
+      "text": "Rest alone doesn't fix autistic burnout because rest alone didn't cause it. Masking accumulates a cost that a holiday can't pay back.",
+      "shape": "micro-insight",
+      "rationale": "Separates mechanism from remedy in one crisp move, validating everyone told to 'just rest' and grounding the concept concretely — without naming any treatment or implying what will work instead.",
+      "source_url": "https://www.simplypsychology.org/autism-masking-burnout.html",
+      "sensitivity_flag": null,
+      "id": "2026-11-29T21-05-44-04",
+      "status": "draft",
+      "char_count": 133,
+      "over_limit": false
+    },
+    {
+      "text": "Diagnosis gave you an answer. It also handed you a list of questions about the last 30 years. You don't have to skip straight to gratitude.",
+      "shape": "validation",
+      "rationale": "Holds the tension between relief and grief that late diagnosis creates without resolving it artificially. 'You don't have to skip straight to gratitude' gives permission without prescribing how to grieve.",
+      "source_url": "https://psyche.co/ideas/late-autism-diagnosis-its-a-relief-but-whos-behind-the-mask",
+      "sensitivity_flag": null,
+      "id": "2026-11-29T21-05-44-05",
+      "status": "draft",
+      "char_count": 139,
+      "over_limit": false
+    },
+    {
+      "text": "A late diagnosis comes with relief and grief at the same time. The grief isn't ingratitude — it's for a younger self who built their whole identity around surviving without the right map.",
+      "shape": "micro-insight",
+      "rationale": "Names the specific grief (for the self forced to survive without understanding) rather than grief in general. 'Without the right map' is concrete and non-clinical, makes the abstraction land without over-explaining.",
+      "source_url": "https://AmbitiousAboutAutism.org.uk/about-us/media-centre/blog/grieving-for-version-of-my-younger-self",
+      "sensitivity_flag": null,
+      "id": "2026-11-29T21-05-44-06",
+      "status": "draft",
+      "char_count": 187,
+      "over_limit": false
+    },
+    {
+      "text": "'Pathological demand avoidance' tells you what's wrong with the person. 'Persistent drive for autonomy' tells you what's happening in their nervous system. The name matters.",
+      "shape": "reframe",
+      "rationale": "The two-sentence contrast makes the stakes of the naming debate immediately legible without demanding a position on official nomenclature. Final sentence lands the point without overstating it.",
+      "source_url": "https://psychology.org.au/insights/how-pathological-demand-avoidance-(pda)-blew-up-on",
+      "sensitivity_flag": "Both 'persistent' and 'pervasive' are cited as alternatives to 'pathological' across sources in the briefing. This post uses 'persistent' — defensible but worth confirming which term the APS source specifically prefers before publishing.",
+      "id": "2026-11-29T21-05-44-07",
+      "status": "draft",
+      "char_count": 173,
+      "over_limit": false
+    },
+    {
+      "text": "The demand isn't the problem. The threat state the demand creates is the problem. Low-demand parenting isn't giving in — it's reducing the threat level so a nervous system can access learning at all.",
+      "shape": "practical",
+      "rationale": "Separates demand from threat in one reframe that validates why conventional parenting advice fails for PDA kids, without claiming low-demand is the universal answer or offering prescriptive steps.",
+      "source_url": "https://pdanorthamerica.org/new-research-on-parenting-pdaers-what-it-really-feels-like-and-why-low-demand-parenting-is-the-path-forward/",
+      "sensitivity_flag": null,
+      "id": "2026-11-29T21-05-44-08",
+      "status": "draft",
+      "char_count": 199,
+      "over_limit": false
+    },
+    {
+      "text": "77% of neurodivergent workers feel pressure to mask at work for fear of retaliation. You're not being paranoid. The fear is rational.",
+      "shape": "validation",
+      "rationale": "Anchors the 'paranoia' feeling to a concrete, current data point. Validation through evidence rather than reassurance — harder to dismiss, more empowering for the reader.",
+      "source_url": "https://www.understood.org/en/press-releases/neurodiversity-at-work-survey-reveals-persistent-stigma-and-role-for-ai-in-the-workplace",
+      "sensitivity_flag": "Stat is from a 614-person US survey (Understood.org, March 2026). Phrasing 'neurodivergent workers' reads broader than the sample. Defensible from the source but worth noting the scope if the post draws scrutiny.",
+      "id": "2026-11-29T21-05-44-09",
+      "status": "draft",
+      "char_count": 133,
+      "over_limit": false
+    },
+    {
+      "text": "What would actually make you feel safe disclosing at work? Not what your company's neurodiversity statement says — what would actually change the math for you?",
+      "shape": "question",
+      "rationale": "Pushes past corporate language into the specific conditions that would shift real behavior. 'Change the math' is concrete and invites varied, specific responses rather than surface-level agreement.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-11-29T21-05-44-10",
+      "status": "draft",
+      "char_count": 159,
+      "over_limit": false
+    },
+    {
+      "text": "The finding isn't that autistic people don't feel their bodies. It's that when they do, their nervous system says *danger* more often than it says *information*.",
+      "shape": "micro-insight",
+      "rationale": "Reframes the pervasive 'low body awareness' narrative with the actual research direction: not less sensitivity but negative interpretation of signals. Connects to anxiety without overstating causation.",
+      "source_url": "https://www.simplypsychology.org/news/how-autistic-people-interpret-internal-body-signals/",
+      "sensitivity_flag": null,
+      "id": "2026-11-29T21-05-44-11",
+      "status": "draft",
+      "char_count": 161,
+      "over_limit": false
+    },
+    {
+      "text": "Unmasking isn't taking off a mask. It's archaeology — sifting through what was you and what was adaptation, in something you've been wearing since you were five.",
+      "shape": "reframe",
+      "rationale": "'Archaeology' reframes unmasking as slow work-of-discovery rather than a switch to flip. 'Something you've been wearing since you were five' locates the difficulty in formation, not reluctance — which removes the shame of slow progress.",
+      "source_url": "https://www.simplypsychology.org/why-unmasking-as-a-late-diagnosed-autistic-adult-is-harder-than-it-sounds.html",
+      "sensitivity_flag": null,
+      "id": "2026-11-29T21-05-44-12",
+      "status": "draft",
+      "char_count": 161,
+      "over_limit": false
+    }
+  ]
+}
