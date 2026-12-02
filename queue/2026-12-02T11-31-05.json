@@ -1,0 +1,138 @@
+{
+  "run_at": "2026-12-02T11:31:05.704Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "Masking didn't break you. Living under constant social threat did. A 2026 study found masking strategies alone didn't predict depression or anxiety once social threat was controlled for. The problem was never the mask.",
+      "shape": "reframe",
+      "rationale": "Opens with the community's near-dogma, then complicates it with research without dismissing lived experience. Shifts blame from individual behaviour to social environment — validating, not accusatory.",
+      "source_url": "https://www.psypost.org/social-anxiety-not-masking-may-drive-mental-health-struggles-in-autistic-adults/",
+      "sensitivity_flag": "Slight simplification: the study controlled for 'social anxiety and social impairment'; 'social threat' is an umbrella shorthand. Defensible — the PsyPost headline itself uses social anxiety as the driver.",
+      "id": "2026-12-02T11-31-05-01",
+      "status": "draft",
+      "char_count": 218,
+      "over_limit": false
+    },
+    {
+      "text": "The research question was wrong for years. Not 'does masking hurt autistic people?' but 'why do autistic people have to live under constant social threat?' The mask was never the problem.",
+      "shape": "micro-insight",
+      "rationale": "Companion to the first angle but takes a sharper systemic frame. Evergreen reframe — doesn't hang on the study stat, so no source needed. Punchy enough to stand alone.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-02T11-31-05-02",
+      "status": "draft",
+      "char_count": 187,
+      "over_limit": false
+    },
+    {
+      "text": "If you got a late autism diagnosis and don't feel grateful yet — that's not a problem. Grief, anger, confusion are all valid stops on this road. You don't have to rush to relief.",
+      "shape": "validation",
+      "rationale": "Names the pressure to fast-forward to gratitude without prescribing what someone should feel instead. High recognition for the late-diagnosed cohort; low demand on the reader.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-02T11-31-05-03",
+      "status": "draft",
+      "char_count": 178,
+      "over_limit": false
+    },
+    {
+      "text": "Late-diagnosed and everyone keeps asking if you feel relieved — but what if the loudest thing right now is grief? What did you actually need to hear first?",
+      "shape": "question",
+      "rationale": "Opens a genuine conversation about post-diagnosis emotional experience without telling anyone what to feel. The question is an invitation, not a lecture setup.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-02T11-31-05-04",
+      "status": "draft",
+      "char_count": 155,
+      "over_limit": false
+    },
+    {
+      "text": "If your autistic child holds it together at school and falls apart at home, that's not a parenting failure. Research suggests autistic kids often feel safest at home. That's your kid falling apart in the safest place they know.",
+      "shape": "reframe",
+      "rationale": "Directly addresses parental shame by flipping the read on home dysregulation. The final sentence lands the reframe without overexplaining. High value for PDA/AuDHD parents.",
+      "source_url": "https://www.buzzsprout.com/2518512/episodes/18495055-why-pda-autistic-children-cope-at-school-and-fall-apart-at-home",
+      "sensitivity_flag": "The 2026 SAGE study referenced in the briefing has no direct URL in the source list; source attached is the podcast covering the same finding. Swap in a direct study link if one becomes available.",
+      "id": "2026-12-02T11-31-05-05",
+      "status": "draft",
+      "char_count": 227,
+      "over_limit": false
+    },
+    {
+      "text": "Your child isn't saving their worst behavior for you. They're saving their safest place for you. That distinction matters.",
+      "shape": "validation",
+      "rationale": "Same angle as Post 5 but distilled to two parallel sentences — for parents who've heard 'they're only like that at home' as an accusation. Short, memorable, shareable.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-02T11-31-05-06",
+      "status": "draft",
+      "char_count": 122,
+      "over_limit": false
+    },
+    {
+      "text": "32% of neurodivergent workers who ask for accommodations are denied. 23% lose a job or face demotion afterward. What would actually need to change to make it safe to ask?",
+      "shape": "question",
+      "rationale": "Leads with structural reality before asking the question — earns the ask honestly. Invites systemic conversation rather than individual tips, which is more truthful here.",
+      "source_url": "https://fortune.com/2025/12/22/as-more-workers-request-accommodations-how-should-workplaces-react/",
+      "sensitivity_flag": null,
+      "id": "2026-12-02T11-31-05-07",
+      "status": "draft",
+      "char_count": 170,
+      "over_limit": false
+    },
+    {
+      "text": "Low-demand parenting doesn't mean no limits. It means limits that bend to your child's actual capacity right now. The floor still exists. It just reads the weather.",
+      "shape": "micro-insight",
+      "rationale": "Answers the most common criticism of PDA-informed parenting in one tight paragraph. The weather metaphor is specific enough to be memorable without being precious. Useful for parents facing pushback from schools or relatives.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-02T11-31-05-08",
+      "status": "draft",
+      "char_count": 164,
+      "over_limit": false
+    },
+    {
+      "text": "Body doubling works not because someone's watching you but because your ADHD brain uses another person's presence as an anchor to right now. Virtual, in-person, background livestream — the nervous system doesn't care which.",
+      "shape": "practical",
+      "rationale": "Names the mechanism (witness anchoring) and immediately makes it actionable by listing low-barrier formats. Transforms 'productivity hack' into 'accommodation need'.",
+      "source_url": "https://www.understood.org/articles/body-doubling-for-adhd-what-it-is-and-how-it-works",
+      "sensitivity_flag": null,
+      "id": "2026-12-02T11-31-05-09",
+      "status": "draft",
+      "char_count": 223,
+      "over_limit": false
+    },
+    {
+      "text": "'Why can I write at a coffee shop but not at my desk?' It's not about noise or caffeine. Social presence anchors the ADHD nervous system to the present moment. The coffee shop is accommodation.",
+      "shape": "micro-insight",
+      "rationale": "Opens with the most universally recognised ADHD experience, then reframes it. 'The coffee shop is accommodation' is the punch — changes how someone reads their own need.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-02T11-31-05-10",
+      "status": "draft",
+      "char_count": 193,
+      "over_limit": false
+    },
+    {
+      "text": "Finding your community isn't self-care fluff. Research consistently links connection with other autistic people to better mental-health outcomes — independent of therapy. Your people might be the most effective tool you have right now.",
+      "shape": "reframe",
+      "rationale": "Uses clinical framing deliberately to elevate community from optional to essential. 'Independent of therapy' is key — makes the point without dismissing formal support.",
+      "source_url": "https://www.unsw.edu.au/newsroom/news/2026/01/what-is-autistic-burnout-and-what-can-you-do-about-it",
+      "sensitivity_flag": "'Tool' is deliberate irony to underscore the evidence-base, but could read as dehumanizing in a screenshot. Consider swapping to 'resource' if the account skews more cautious.",
+      "id": "2026-12-02T11-31-05-11",
+      "status": "draft",
+      "char_count": 235,
+      "over_limit": false
+    },
+    {
+      "text": "Burning out before you knew you were autistic is a different kind of injury. No vocabulary for your own limits. No permission to need less. Years of self-blame for something that had a name all along.",
+      "shape": "validation",
+      "rationale": "Names the compounding harm of late diagnosis — not just missed support in childhood, but years of misattributed suffering. High recognition, low demand on the reader, potentially very shareable.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/41207162/",
+      "sensitivity_flag": null,
+      "id": "2026-12-02T11-31-05-12",
+      "status": "draft",
+      "char_count": 200,
+      "over_limit": false
+    }
+  ]
+}
