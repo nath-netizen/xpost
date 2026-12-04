@@ -1,0 +1,138 @@
+{
+  "run_at": "2026-12-04T08:16:42.420Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "Recovery from autistic burnout isn't about building tolerance. A 2026 study points to reduced demands as the actual mechanism of recovery. That's not avoidance. That's what the research found.",
+      "shape": "reframe",
+      "rationale": "Directly names the friction between community wisdom (rest and reduce) and therapeutic pressure (push through), and grounds the reframe in the Clarey et al. study without overstating it. Tight, declarative ending lands the punch.",
+      "source_url": "https://www.psychologytoday.com/us/blog/mental-health-reimagined/202610/the-circular-logic-of-autistic-burnout-and-low-demand",
+      "sensitivity_flag": "Defensible — Clarey et al., Autism journal, July 2026. However the debate is live; a Psychology Today piece calls this framing 'circular logic.' Post correctly presents it as a research finding, not settled consensus. No medical-advice risk as written.",
+      "id": "2026-12-04T08-16-42-01",
+      "status": "draft",
+      "char_count": 192,
+      "over_limit": false
+    },
+    {
+      "text": "Autistic burnout isn't a type of depression. Researchers now describe it as a physical event — different mechanism, different recovery path. That distinction matters a lot if you're trying to get support that actually helps.",
+      "shape": "micro-insight",
+      "rationale": "Names the clinical conflation that leaves people feeling unseen and misrouted. 'Different recovery path' is specific enough to be useful but vague enough to avoid prescribing any intervention. Could meaningfully change a GP conversation.",
+      "source_url": "https://www.psychotherapynetworker.org/article/the-truth-about-autistic-burnout/",
+      "sensitivity_flag": "Could be read as implying depression treatment is wrong. 'Different recovery path' is deliberately non-specific to avoid that. Watch for readings that extract 'don't take medication' — the text doesn't say that. Mild flag; monitor replies.",
+      "id": "2026-12-04T08-16-42-02",
+      "status": "draft",
+      "char_count": 224,
+      "over_limit": false
+    },
+    {
+      "text": "If returning to the office has felt like the walls closing in, that's not weakness. For many autistic and ADHD workers, the environment itself is the job — before the actual work even starts.",
+      "shape": "validation",
+      "rationale": "Structural framing — environment as the problem, not the person — makes this validating without being self-help. 'The environment itself is the job' captures hidden bandwidth cost without inventing a specific statistic. 'For many' not 'all.'",
+      "source_url": "https://diginomica.com/employers-are-convinced-they-provide-effective-support-neurodivergent-employees-lived-experiences",
+      "sensitivity_flag": null,
+      "id": "2026-12-04T08-16-42-03",
+      "status": "draft",
+      "char_count": 191,
+      "over_limit": false
+    },
+    {
+      "text": "If you spent years in therapy for anxiety or depression before anyone mentioned autism — you weren't misreading yourself. You were misread by a system that wasn't built to see you.",
+      "shape": "validation",
+      "rationale": "Reframes individual experience as a documented collective pattern — the misdiagnosis pipeline — without clinical advice. 'A system that wasn't built to see you' is accurate and structural, not accusatory toward individual clinicians.",
+      "source_url": "https://www.bacp.co.uk/bacp-journals/bacp-children-young-people-and-families-journal/2026/articles-june/articles-june/unhidden/",
+      "sensitivity_flag": null,
+      "id": "2026-12-04T08-16-42-04",
+      "status": "draft",
+      "char_count": 180,
+      "over_limit": false
+    },
+    {
+      "text": "Late diagnosis is relief — and then you realise you don't know which parts of you were always there and which parts you built to survive. Have you found something that felt like you, on the other side?",
+      "shape": "question",
+      "rationale": "Opens honest conversation about identity post-diagnosis without giving easy answers. The question is genuine, not rhetorical — it invites the community to share rather than collect agreement. Validation hook embedded in the setup.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-04T08-16-42-05",
+      "status": "draft",
+      "char_count": 201,
+      "over_limit": false
+    },
+    {
+      "text": "'Pathological demand avoidance' puts the defect inside the person. 'Persistent drive for autonomy' describes what the nervous system is actually doing: protecting itself. The name matters.",
+      "shape": "reframe",
+      "rationale": "Enters the live naming debate on the side of descriptive accuracy. Grounds the reframe somatically — 'what the nervous system is actually doing' — which is harder to dismiss than a purely political or identity argument.",
+      "source_url": "https://pdanorthamerica.org/what-is-pda/",
+      "sensitivity_flag": "The PDA renaming debate is not clinically settled — this presents one framing as more accurate. Defensible as an advocacy position (significant community and some clinical support) but worth flagging that it is not a consensus term change.",
+      "id": "2026-12-04T08-16-42-06",
+      "status": "draft",
+      "char_count": 188,
+      "over_limit": false
+    },
+    {
+      "text": "Low-demand parenting doesn't mean no demands. It means deciding which ones actually matter — usually safety — and handing back control everywhere else. That's not permissive. That's strategic.",
+      "shape": "practical",
+      "rationale": "Sharp, clean distinction empowers parents defending this approach to skeptical family members, schools, and clinicians. 'Strategic' reframes what's often framed as passivity or permissiveness. Actionable without clinical framing.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-04T08-16-42-07",
+      "status": "draft",
+      "char_count": 192,
+      "over_limit": false
+    },
+    {
+      "text": "The exhaustion isn't just from the job. It's from the second, invisible job of compensating for how your brain works through the first one. That energy runs out slowly — until one day it doesn't.",
+      "shape": "micro-insight",
+      "rationale": "'Second invisible job' is a compact, vivid image that names the hidden ADHD/executive-function tax without jargon. Reframes apparent sudden collapse as the predictable end of a long slow drain — removes self-blame without overclaiming.",
+      "source_url": "https://www.psychologytoday.com/us/blog/on-your-way-with-adhd/202602/managing-adhd-in-the-workplace",
+      "sensitivity_flag": null,
+      "id": "2026-12-04T08-16-42-08",
+      "status": "draft",
+      "char_count": 195,
+      "over_limit": false
+    },
+    {
+      "text": "Grieving your diagnosis doesn't mean you don't want it. It means you're finally letting yourself feel what it cost to go so long without it.",
+      "shape": "validation",
+      "rationale": "Tightest post in the set at ~141 characters. Names a specific emotional texture — retroactive grief — that surprises many late-diagnosed people and confuses their families. Entirely self-contained; no setup required.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-04T08-16-42-09",
+      "status": "draft",
+      "char_count": 140,
+      "over_limit": false
+    },
+    {
+      "text": "Polyvagal theory gave a lot of us language for our nervous systems that nothing else did. It's also being seriously challenged by neuroscientists right now. Does the framework still feel useful to you, knowing that?",
+      "shape": "question",
+      "rationale": "Models intellectual honesty without invalidating lived experience. Doesn't debunk — asks. 'Both things can be true' framing respects a community that's learned to distrust oversimplified frameworks while still naming real scientific tension.",
+      "source_url": "https://www.thetransmitter.org/spectrum/brain-body-connection-may-ease-autistic-peoples-social-problems",
+      "sensitivity_flag": "'Seriously challenged by neuroscientists' is accurate (Feb 2026 clinical paper) and doesn't claim full disproof. Watch that replies don't read this as a full debunking — the question form is the safeguard. Do not sharpen the language if edited.",
+      "id": "2026-12-04T08-16-42-10",
+      "status": "draft",
+      "char_count": 215,
+      "over_limit": false
+    },
+    {
+      "text": "The pattern of autistic women being diagnosed with anxiety, depression, or an eating disorder first isn't bad luck. Research is now naming it as a systemic failure — the same wrong doors, over and over.",
+      "shape": "micro-insight",
+      "rationale": "Reframes misdiagnosis from individual experience to documented collective pattern. 'Same wrong doors' is compact and vivid. Grounded in BACP June 2026 and Frontiers 2025 papers, both of which name this as systemic.",
+      "source_url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1704579/full",
+      "sensitivity_flag": "'Autistic women' reflects the research population cited. This may feel exclusionary to AFAB/nonbinary people whose experience is equally captured by the pattern — a reply acknowledging that would be appropriate if raised.",
+      "id": "2026-12-04T08-16-42-11",
+      "status": "draft",
+      "char_count": 202,
+      "over_limit": false
+    },
+    {
+      "text": "There's active debate about autistic burnout recovery: reduce demands, or build tolerance gradually? One is backed by a 2026 study. The other still dominates most therapy rooms. Which has matched your experience?",
+      "shape": "question",
+      "rationale": "Enters the live professional dispute as a genuine question rather than taking a side. 'Which has matched your experience?' centres community knowledge without clinical authority. Companion to post 1 — different shape, same angle.",
+      "source_url": "https://www.psychologytoday.com/us/blog/mental-health-reimagined/202610/the-circular-logic-of-autistic-burnout-and-low-demand",
+      "sensitivity_flag": "'Dominates most therapy rooms' is a reasonable characterisation of current practice, not a cited statistic — flag this if the post is published, as a reply challenging that claim is plausible. 'One is backed by a 2026 study' is defensible (Clarey et al.).",
+      "id": "2026-12-04T08-16-42-12",
+      "status": "draft",
+      "char_count": 212,
+      "over_limit": false
+    }
+  ]
+}
