@@ -1,0 +1,138 @@
+{
+  "run_at": "2026-12-05T21:04:30.954Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "Autistic burnout doesn't end when the demands pause. It ends when the demands change. Rest is a gap in the pressure. Recovery is when the pressure actually shifts.",
+      "shape": "reframe",
+      "rationale": "Names the mechanism cleanly and cuts the shame loop of 'I rested but it came back.' Anchored in WSU Jan 2026 research on conditions-change framing. Short, punchy — three sentences do real work.",
+      "source_url": "https://www.westernsydney.edu.au/news-centre/stories/2026/what-is-autistic-burnout-and-what-can-you-do-about-it",
+      "sensitivity_flag": null,
+      "id": "2026-12-05T21-04-30-01",
+      "status": "draft",
+      "char_count": 163,
+      "over_limit": false
+    },
+    {
+      "text": "Rest helped — until Monday. The demands hadn't changed, so neither did the burnout. What would actually need to shift in your life for recovery to hold?",
+      "shape": "question",
+      "rationale": "Softer entry point to the same angle — names recurrence without blame, then invites the community to name their own conditions. The question does the work without lecturing.",
+      "source_url": "https://embrace-autism.com/why-rest-alone-may-not-help-autistic-burnout/",
+      "sensitivity_flag": null,
+      "id": "2026-12-05T21-04-30-02",
+      "status": "draft",
+      "char_count": 152,
+      "over_limit": false
+    },
+    {
+      "text": "Autistic burnout isn't depression. It isn't work stress. It's what happens when years of masking and demand overload finally collect their debt — and the tools for the other two don't touch it.",
+      "shape": "micro-insight",
+      "rationale": "Gives precise, clinically grounded language for a third thing. Addresses directly the experience of therapy not shifting because the actual driver was never named. Raymaker framing now circulating widely in 2026 commentary.",
+      "source_url": "https://www.unsw.edu.au/newsroom/news/2026/01/what-is-autistic-burnout-and-what-can-you-do-about-it",
+      "sensitivity_flag": null,
+      "id": "2026-12-05T21-04-30-03",
+      "status": "draft",
+      "char_count": 193,
+      "over_limit": false
+    },
+    {
+      "text": "If therapy for 'depression' and 'anxiety' never quite moved the needle — it's worth asking if the real driver was masking and long-term demand overload. Those need different language, and different support.",
+      "shape": "micro-insight",
+      "rationale": "Validates the experience of treatment not moving without dismissing therapy; redirects toward more accurate framing. Speaks to an already-neurodivergent community, so not a diagnosis prompt. 'Worth asking' keeps it exploratory, not prescriptive.",
+      "source_url": "https://www.sondermind.com/resources/articles-and-content/autistic-burnout-recovery/",
+      "sensitivity_flag": "Borderline: could be read as discouraging therapy or implying prior treatment was inadequate. Mitigated by 'worth asking' framing and community context. Consider whether 'alongside' — signalling both/and rather than either/or — would reduce that read without killing the point.",
+      "id": "2026-12-05T21-04-30-04",
+      "status": "draft",
+      "char_count": 206,
+      "over_limit": false
+    },
+    {
+      "text": "Nobody tells you that late-diagnosis relief and late-diagnosis grief don't take turns. They show up at the same time, for a long time. That's not a problem to fix.",
+      "shape": "validation",
+      "rationale": "Names a specific, under-acknowledged experience with precision and permission. The 'not a problem to fix' landing is essential — it resists the cultural pressure to resolve. Supported by 2026 peer-reviewed 'sustained liminal identity state' framing.",
+      "source_url": "https://psyche.co/ideas/late-autism-diagnosis-its-a-relief-but-whos-behind-the-mask",
+      "sensitivity_flag": null,
+      "id": "2026-12-05T21-04-30-05",
+      "status": "draft",
+      "char_count": 163,
+      "over_limit": false
+    },
+    {
+      "text": "The research has a name for it: 'sustained liminal identity state.' The community calls it Tuesday. Late-diagnosis grief and relief don't resolve into each other. They just coexist.",
+      "shape": "micro-insight",
+      "rationale": "Uses the research language as a payoff rather than a lead — earns a wry smile before landing the validation. Distinct post shape from the pure validation version above; slightly more shareable for people who've been told they 'should feel better by now.'",
+      "source_url": "https://psyche.co/ideas/late-autism-diagnosis-its-a-relief-but-whos-behind-the-mask",
+      "sensitivity_flag": null,
+      "id": "2026-12-05T21-04-30-06",
+      "status": "draft",
+      "char_count": 181,
+      "over_limit": false
+    },
+    {
+      "text": "Everyone says unmask. But what if you masked so long you can't tell which parts are really you? That's not failure — that's what decades of survival looks like.",
+      "shape": "validation",
+      "rationale": "Pushes back on a dominant but incomplete narrative without dismissing unmasking as a goal. Names the disorienting in-between state without pathologising it. Evergreen experience with resurging 2026 discourse across community writing.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-05T21-04-30-07",
+      "status": "draft",
+      "char_count": 160,
+      "over_limit": false
+    },
+    {
+      "text": "Getting workplace accommodations requires exactly the kind of sustained, executive-function-heavy admin that you need accommodations for. The process is the barrier.",
+      "shape": "reframe",
+      "rationale": "Sharp systemic critique with a named mechanism — not vague 'workplaces are ableist' but a specific structural trap. Two sentences; the second one lands hard. Directly grounded in CIPD 2026 research.",
+      "source_url": "https://www.cipd.org/uk/about/blogs/what-neurodivergent-workers-are-telling-us-what-managers-need-to-understand/",
+      "sensitivity_flag": null,
+      "id": "2026-12-05T21-04-30-08",
+      "status": "draft",
+      "char_count": 165,
+      "over_limit": false
+    },
+    {
+      "text": "AuDHD isn't just having both. It's your ADHD brain wanting to blow up your routines while your autistic brain is depending on them. That internal friction is real — and exhausting.",
+      "shape": "micro-insight",
+      "rationale": "Gives a concrete structural explanation for a widely felt but rarely named experience. Accessible without being reductive. Anchored in Psychotherapy Networker Sept/Oct 2026 and Vanderbilt dual-diagnosis framing.",
+      "source_url": "https://www.psychotherapynetworker.org/article/the-audhd-paradox/",
+      "sensitivity_flag": null,
+      "id": "2026-12-05T21-04-30-09",
+      "status": "draft",
+      "char_count": 180,
+      "over_limit": false
+    },
+    {
+      "text": "If you're an adult PDAer: you weren't a difficult child who didn't grow out of it. You're a person whose nervous system treats demands as genuine threats — and almost nothing in print is written for you.",
+      "shape": "validation",
+      "rationale": "Directly addresses adult PDAers who have encountered only child-focused literature. Reframes the childhood narrative without pathologising. Uses identity-first 'PDAer' appropriate to community norms.",
+      "source_url": "https://www.pdasociety.org.uk/?p=3418",
+      "sensitivity_flag": null,
+      "id": "2026-12-05T21-04-30-10",
+      "status": "draft",
+      "char_count": 203,
+      "over_limit": false
+    },
+    {
+      "text": "If your PDA child escalates the more you apply rewards and consequences — you're not failing at parenting. You're applying a system that was never designed for how their nervous system works.",
+      "shape": "reframe",
+      "rationale": "Targeted at parent audience; relieves shame while pointing to the structural issue, not the child or the parent as the problem. Supported by Apr 2026 Psychology Today post and PMC first US-based study of PDA families.",
+      "source_url": "https://www.psychologytoday.com/us/blog/your-quality-of-life/202604/parenting-a-child-with-pathological-demand-avoidance",
+      "sensitivity_flag": null,
+      "id": "2026-12-05T21-04-30-11",
+      "status": "draft",
+      "char_count": 191,
+      "over_limit": false
+    },
+    {
+      "text": "59% of neurodivergent workers fear disclosing will hurt their career. For those who spent years masking just to stay employed: has that calculation shifted for you? Did disclosing help?",
+      "shape": "question",
+      "rationale": "Sourced stat anchors a genuine open question — no clean answer, which is the point. Invites honest exchange from people whose risk calculus varies by industry, country, and manager. No outrage bait; just a real conversation most are already having privately.",
+      "source_url": "https://fortune.com/2025/12/22/as-more-workers-request-accommodations-how-should-workplaces-react/",
+      "sensitivity_flag": null,
+      "id": "2026-12-05T21-04-30-12",
+      "status": "draft",
+      "char_count": 185,
+      "over_limit": false
+    }
+  ]
+}
