@@ -1,0 +1,138 @@
+{
+  "run_at": "2026-12-10T03:51:33.772Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "If rest actually helps a little but nothing else does — it might not be depression. Autistic burnout responds to reducing load, not mood-state interventions. The difference matters a lot.",
+      "shape": "reframe",
+      "rationale": "Opens with the specific lived-experience heuristic (rest that partially works), names the clinical distinction without overstating it, and lands on stakes. Self-contained, 189 chars.",
+      "source_url": "https://embrace-autism.com/autistic-burnout-is-not-depression/",
+      "sensitivity_flag": "The phrase 'it might not be depression' could be read as nudging someone to question an existing diagnosis. The hedge 'might' and the experiential anchor keep it descriptive rather than prescriptive, but worth flagging.",
+      "id": "2026-12-10T03-51-33-01",
+      "status": "draft",
+      "char_count": 187,
+      "over_limit": false
+    },
+    {
+      "text": "Years of treatment that didn't touch it isn't a failure of trying. Sometimes the frame was wrong. Autistic burnout and depression overlap — but they aren't the same thing.",
+      "shape": "validation",
+      "rationale": "Validates the late-diagnosed adult experience of treatment not working without implying anyone should change their care. Stays in the register of naming a pattern, not prescribing action. 172 chars.",
+      "source_url": "https://neurodivergentinsights.com/autistic-burnout-vs-depression/",
+      "sensitivity_flag": null,
+      "id": "2026-12-10T03-51-33-02",
+      "status": "draft",
+      "char_count": 171,
+      "over_limit": false
+    },
+    {
+      "text": "Fine on paper. Completely depleted in reality. Masking doesn't announce when it's failing — it just runs expensive hidden processes until it can't. Late-diagnosed adults know this arithmetic.",
+      "shape": "validation",
+      "rationale": "Uses the infrastructure framing from UNSW research. 'Know this arithmetic' invites recognition without claiming universality. Tight parallel structure carries the rhythm. 191 chars.",
+      "source_url": "https://www.unsw.edu.au/newsroom/news/2026/01/what-is-autistic-burnout-and-what-can-you-do-about-it",
+      "sensitivity_flag": null,
+      "id": "2026-12-10T03-51-33-03",
+      "status": "draft",
+      "char_count": 191,
+      "over_limit": false
+    },
+    {
+      "text": "Masking built in childhood is infrastructure. By the time it fails in adulthood, it's been running silently for 20+ years. That's why the crash looks mysterious.",
+      "shape": "micro-insight",
+      "rationale": "Single, clean reframe. The infrastructure metaphor explains the presentation gap without pathologizing. Different angle than post 3 — this one names the temporal mechanism rather than the felt experience. 162 chars.",
+      "source_url": "https://www.simplypsychology.org/news/thematic-analysis-of-autistic-burnout/",
+      "sensitivity_flag": null,
+      "id": "2026-12-10T03-51-33-04",
+      "status": "draft",
+      "char_count": 161,
+      "over_limit": false
+    },
+    {
+      "text": "The problem isn't that neurodivergent workers don't ask for accommodations. It's that the system makes asking a risk calculation most people rationally lose.",
+      "shape": "reframe",
+      "rationale": "Reframes individual 'failure to disclose' as a systemic design problem. Respects reader intelligence. Doesn't offer false hope or prescribe what workers should do. 157 chars. Directly grounded in CIPD framing and Understood.org data.",
+      "source_url": "https://www.understood.org/en/press-releases/neurodiversity-at-work-survey-reveals-persistent-stigma-and-role-for-ai-in-the-workplace",
+      "sensitivity_flag": null,
+      "id": "2026-12-10T03-51-33-05",
+      "status": "draft",
+      "char_count": 157,
+      "over_limit": false
+    },
+    {
+      "text": "70% of neurodivergent employees don't know what accommodations they're entitled to at work. The gap between what policy allows and what people can actually access is doing a lot of work.",
+      "shape": "micro-insight",
+      "rationale": "Leads with a defensible stat from the Understood.org 2026 survey. Second sentence names the structural implication without overreaching. 186 chars. Stat is specific enough to be useful, not cherry-picked for outrage.",
+      "source_url": "https://www.understood.org/en/press-releases/neurodiversity-at-work-survey-reveals-persistent-stigma-and-role-for-ai-in-the-workplace",
+      "sensitivity_flag": null,
+      "id": "2026-12-10T03-51-33-06",
+      "status": "draft",
+      "char_count": 186,
+      "over_limit": false
+    },
+    {
+      "text": "Half-right in autistic spaces. Half-right in ADHD spaces. AuDHD isn't just having both — it's belonging fully in neither until someone finally names the overlap.",
+      "shape": "validation",
+      "rationale": "Leads with the felt experience ('half-right') documented in clinical survey of 3,200+ AuDHD-identified adults. Lands on the structural cause without overpromising that naming fixes it. 162 chars.",
+      "source_url": "https://www.psychotherapynetworker.org/article/the-audhd-paradox/",
+      "sensitivity_flag": null,
+      "id": "2026-12-10T03-51-33-07",
+      "status": "draft",
+      "char_count": 161,
+      "over_limit": false
+    },
+    {
+      "text": "A 'no' that escalates when pushed harder isn't defiance. It's a nervous system treating any limit on autonomy as a threat. Pushing harder just confirms the threat.",
+      "shape": "reframe",
+      "rationale": "Classic inside-out reframe — starts with the behaviour as it typically appears, inverts the reading. Actionable by implication without prescribing a specific approach. Directly tied to ADHD Conference 2026 session framing. 164 chars.",
+      "source_url": "https://theadhdconference.swoogo.com/ADHD2026/session/4180294/a-%E2%80%9Cno%E2%80%9D-that-means-%E2%80%9Chelp%E2%80%9D-understanding-demand-avoidance",
+      "sensitivity_flag": null,
+      "id": "2026-12-10T03-51-33-08",
+      "status": "draft",
+      "char_count": 163,
+      "over_limit": false
+    },
+    {
+      "text": "\"Persistent Drive for Autonomy\" instead of \"Pathological Demand Avoidance.\" Does changing that one word actually change how a child is treated — or is it just aesthetics?",
+      "shape": "question",
+      "rationale": "Genuinely open — doesn't telegraph an answer. Community split is real (diagnostic access vs. stigma harm), which makes this productive rather than inflammatory. 170 chars. Invites substantive disagreement.",
+      "source_url": "https://cornet-parrot-cyeb.squarespace.com/blog/the-problem-with-pda-and-a-solution",
+      "sensitivity_flag": "Some people rely on the 'Pathological' framing for insurance or diagnostic access — 'or is it just aesthetics' should not be read as answering its own question. Worth monitoring replies to ensure the question stays open in context.",
+      "id": "2026-12-10T03-51-33-09",
+      "status": "draft",
+      "char_count": 170,
+      "over_limit": false
+    },
+    {
+      "text": "Co-regulation is real. But you can't lend calm you don't have. 'Just stay calm' fails because the situation has already depleted the resource it's asking for.",
+      "shape": "validation",
+      "rationale": "Names the specific failure mode of standard carer advice in a way that's both validating and analytically precise. Doesn't tell carers what to do — confirms why it's hard without piling on blame. 159 chars.",
+      "source_url": "https://www.psychotherapynetworker.org/article/helping-parents-with-neurodivergent-kids/",
+      "sensitivity_flag": null,
+      "id": "2026-12-10T03-51-33-10",
+      "status": "draft",
+      "char_count": 158,
+      "over_limit": false
+    },
+    {
+      "text": "Before you try to co-regulate, notice your own nervous system first. Not because you're the problem — because you can't offer regulation you don't have.",
+      "shape": "practical",
+      "rationale": "Single, low-demand, concrete action (notice your state before acting). The 'not because you're the problem' clause preempts the most likely misread. No medical advice — somatic awareness is not treatment. 153 chars.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-10T03-51-33-11",
+      "status": "draft",
+      "char_count": 152,
+      "over_limit": false
+    },
+    {
+      "text": "Demand avoidance can look identical whether it comes from a PDA nervous system or from trauma. The support looks different either way. How do you even know what you're working with?",
+      "shape": "question",
+      "rationale": "Honest, non-rhetorical open question that respects genuine unresolved research (a 2026 systematic review found no first-person PDA studies). Doesn't claim an answer. Useful to carers precisely because it names the diagnostic uncertainty clearly. 181 chars.",
+      "source_url": "https://theautisticmom.substack.com/p/is-it-pda-or-trauma",
+      "sensitivity_flag": null,
+      "id": "2026-12-10T03-51-33-12",
+      "status": "draft",
+      "char_count": 181,
+      "over_limit": false
+    }
+  ]
+}
