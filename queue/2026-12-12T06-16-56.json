@@ -1,0 +1,138 @@
+{
+  "run_at": "2026-12-12T06:16:56.049Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "PDA doesn't mean your child is manipulating you. It means their nervous system reads an ordinary request as a threat to survival. That changes everything about how you respond.",
+      "shape": "reframe",
+      "rationale": "Leads with the community's most common painful misread ('manipulative child') and replaces it with the nervous-system framing. Self-contained, under 180 chars, no medical advice, no 'all PDA kids'.",
+      "source_url": "https://pdanorthamerica.org/what-is-pda/",
+      "sensitivity_flag": null,
+      "id": "2026-12-12T06-16-56-01",
+      "status": "draft",
+      "char_count": 176,
+      "over_limit": false
+    },
+    {
+      "text": "Autistic burnout doesn't end when you rest. It ends when the demands that caused it are actually reduced. Rest is a pause button, not a cure.",
+      "shape": "practical",
+      "rationale": "Tight actionable reframe grounded in Embrace Autism and Psychology Today Oct 2026 piece. Names why 'just rest' fails without overpromising what demand-reduction delivers. 141 chars.",
+      "source_url": "https://embrace-autism.com/why-rest-alone-may-not-help-autistic-burnout/",
+      "sensitivity_flag": null,
+      "id": "2026-12-12T06-16-56-02",
+      "status": "draft",
+      "char_count": 141,
+      "over_limit": false
+    },
+    {
+      "text": "If masking started in childhood, there's no mask you're consciously wearing. You have to archaeologically uncover who you actually are. That takes time. That's not weakness — it's the work.",
+      "shape": "validation",
+      "rationale": "Directly addresses the 'just unmask' advice given to late-diagnosed autistic adults. The archaeology metaphor is precise and vivid. Keeps agency with the reader, no pity. ~191 chars.",
+      "source_url": "https://www.simplypsychology.org/why-unmasking-as-a-late-diagnosed-autistic-adult-is-harder-than-it-sounds.html",
+      "sensitivity_flag": null,
+      "id": "2026-12-12T06-16-56-03",
+      "status": "draft",
+      "char_count": 189,
+      "over_limit": false
+    },
+    {
+      "text": "The 'just unmask' message was theorized in contexts where autistic behavior reads as 'awkward' — not 'threatening.' For many Black autistic people, that calculation is completely different.",
+      "shape": "reframe",
+      "rationale": "Draws directly on University of Michigan and Essex research; attributes the insight to community knowledge and research rather than speaking for anyone. 'Many' avoids overgeneralization. ~189 chars.",
+      "source_url": "https://deepblue.lib.umich.edu/items/254a842d-1090-4d17-9a1e-8a73b7973fbf",
+      "sensitivity_flag": "Post amplifies an experience that may not be the writer's own. Framing stays close to the research's language and credits community knowledge — but review before publishing to ensure it reads as amplification rather than summarizing from outside the experience.",
+      "id": "2026-12-12T06-16-56-04",
+      "status": "draft",
+      "char_count": 189,
+      "over_limit": false
+    },
+    {
+      "text": "AuDHD isn't just ADHD plus autism. It's being wired to crave novelty and need sameness simultaneously. You'll blow up your own routine, then struggle to function without it. Not inconsistency — two nervous systems fighting.",
+      "shape": "micro-insight",
+      "rationale": "Names the AuDHD internal paradox with precision; grounded in a 3,200-person survey from Psychotherapy Networker Oct 2026. Structural framing removes self-blame. ~222 chars.",
+      "source_url": "https://www.psychotherapynetworker.org/article/the-audhd-paradox/",
+      "sensitivity_flag": null,
+      "id": "2026-12-12T06-16-56-05",
+      "status": "draft",
+      "char_count": 223,
+      "over_limit": false
+    },
+    {
+      "text": "7 in 10 neurodivergent employees don't know what workplace accommodations they're entitled to. If you've masked through a job rather than ask — was it because you didn't know, or because you didn't think it would go well?",
+      "shape": "question",
+      "rationale": "Opens a genuine dual-track discussion grounded in the Understood.org 2026 survey stat. The question is not rhetorical bait — both answers are real and lead somewhere honest. ~221 chars.",
+      "source_url": "https://www.understood.org/en/research-and-surveys/understood-org-survey-neurodiversity-at-work-2026",
+      "sensitivity_flag": null,
+      "id": "2026-12-12T06-16-56-06",
+      "status": "draft",
+      "char_count": 221,
+      "over_limit": false
+    },
+    {
+      "text": "'Poor body awareness' isn't quite right. Many autistic people are acutely tuned to body signals — they just evaluate them as danger. The problem isn't that you don't notice. It's that your nervous system reads 'tired' as a threat.",
+      "shape": "reframe",
+      "rationale": "Flips a persistent clinical oversimplification using 2026 Autism journal research. 'Many autistic people' avoids overgeneralizing while keeping the reframe sharp. ~231 chars.",
+      "source_url": "https://www.simplypsychology.org/how-autistic-people-interpret-internal-body-signals.html",
+      "sensitivity_flag": null,
+      "id": "2026-12-12T06-16-56-07",
+      "status": "draft",
+      "char_count": 230,
+      "over_limit": false
+    },
+    {
+      "text": "Research is now documenting what PDA families already knew: they are being blamed for a nervous system response that standard discipline was never designed to reach.",
+      "shape": "validation",
+      "rationale": "Leads with community credibility ('already knew') and uses the 2025 qualitative study to give that knowledge institutional weight. No pity, no inspiration framing. ~164 chars.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747059/",
+      "sensitivity_flag": null,
+      "id": "2026-12-12T06-16-56-08",
+      "status": "draft",
+      "char_count": 165,
+      "over_limit": false
+    },
+    {
+      "text": "'Persistent drive for autonomy' isn't just a kinder label for PDA. It's a mechanistic description. It tells you what the brain is protecting, not what the child is doing wrong.",
+      "shape": "micro-insight",
+      "rationale": "Companion to the PDA reframe but angles on why the naming shift actually matters — not politics, mechanism. Stands alone without reading the other post. ~176 chars.",
+      "source_url": "https://pdanorthamerica.org/what-is-pda/",
+      "sensitivity_flag": null,
+      "id": "2026-12-12T06-16-56-09",
+      "status": "draft",
+      "char_count": 176,
+      "over_limit": false
+    },
+    {
+      "text": "If you rested from autistic burnout and still fell apart when you returned to your life: the problem wasn't that you didn't rest enough. The environment that caused it was still there.",
+      "shape": "validation",
+      "rationale": "Directly validates the failed-recovery experience without implying the person did recovery wrong. Evergreen reframe; no source needed, no claim beyond what the burnout literature broadly supports.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-12T06-16-56-10",
+      "status": "draft",
+      "char_count": 184,
+      "over_limit": false
+    },
+    {
+      "text": "When masking is automatic survival from childhood, 'unmasking' isn't a decision you make. It's a slow excavation. You can't take off a mask you forgot you were wearing.",
+      "shape": "micro-insight",
+      "rationale": "More compressed, imagistic take on the unmasking angle — the archaeology metaphor distilled to its sharpest form. At ~168 chars it breathes. Stands alone as an evergreen insight.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-12T06-16-56-11",
+      "status": "draft",
+      "char_count": 168,
+      "over_limit": false
+    },
+    {
+      "text": "Neurodivergent women who requested workplace accommodations were denied at three times the rate of neurotypical women. Knowing what you're entitled to isn't a luxury — it's protective.",
+      "shape": "practical",
+      "rationale": "Leads with the specific, defensible stat (22% vs 7% from Understood.org 2026 survey) scoped correctly to women; closes with a framing that makes information-seeking feel like self-protection, not bureaucracy. ~184 chars.",
+      "source_url": "https://www.understood.org/en/research-and-surveys/understood-org-survey-neurodiversity-at-work-2026",
+      "sensitivity_flag": "Stat is scoped to women in the survey — post correctly reflects that scope. Verify the 3x ratio against the published survey figures before posting; the briefing cites 22% vs 7%, which supports 'three times' but the exact published wording should be confirmed.",
+      "id": "2026-12-12T06-16-56-12",
+      "status": "draft",
+      "char_count": 184,
+      "over_limit": false
+    }
+  ]
+}
