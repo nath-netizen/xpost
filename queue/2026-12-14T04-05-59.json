@@ -1,0 +1,138 @@
+{
+  "run_at": "2026-12-14T04:05:59.171Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "A meltdown is an outpouring of energy. Autistic burnout is a dearth of it. They look similar from the outside. They need opposite responses.",
+      "shape": "micro-insight",
+      "rationale": "Quotes the research distinction cleanly and without elaboration. The gap between the two concepts is the whole insight — the post earns its share by naming it once, sharply.",
+      "source_url": "https://www.unsw.edu.au/newsroom/news/2026/01/what-is-autistic-burnout-and-what-can-you-do-about-it",
+      "sensitivity_flag": null,
+      "id": "2026-12-14T04-05-59-01",
+      "status": "draft",
+      "char_count": 140,
+      "over_limit": false
+    },
+    {
+      "text": "Getting a late autism diagnosis can feel like relief and grief at once. Both are real. You don't have to skip the grief to prove you're grateful for finally having words.",
+      "shape": "validation",
+      "rationale": "Names the dual emotional texture the briefing identifies as under-served, and gives permission without prescribing what comes next. No rush to 'it gets better.'",
+      "source_url": "https://psyche.co/ideas/late-autism-diagnosis-its-a-relief-but-whos-behind-the-mask",
+      "sensitivity_flag": null,
+      "id": "2026-12-14T04-05-59-02",
+      "status": "draft",
+      "char_count": 170,
+      "over_limit": false
+    },
+    {
+      "text": "84% of autistic adults were told to stop stimming at some point. Stimming is regulation. When you suppress it, you don't remove the need — you remove the tool.",
+      "shape": "reframe",
+      "rationale": "Leads with the stat, lands on the neuroscience flip. The 'tool vs. need' framing converts an abstract finding into something immediately usable in an IEP meeting or therapist conversation.",
+      "source_url": "https://www.gold.ac.uk/news/stimming-and-social-acceptance/",
+      "sensitivity_flag": "The 84% figure is attributed to a 2026 professional survey described in the briefing but not explicitly named. Verify this statistic appears in or is directly supported by the Goldsmiths source before publishing.",
+      "id": "2026-12-14T04-05-59-03",
+      "status": "draft",
+      "char_count": 159,
+      "over_limit": false
+    },
+    {
+      "text": "For many autistic workers, working from home was an accommodation — sensory control, no commute, predictable structure. It just wasn't labeled one. RTO didn't remove a perk. It removed accessibility.",
+      "shape": "reframe",
+      "rationale": "The 'unlabeled accommodation' framing is the entire rhetorical move. It gives autistic workers precise language to use with HR — not 'I prefer WFH' but 'you removed an accommodation.'",
+      "source_url": "https://allwork.space/2026/05/tips-hr-teams-need-to-better-support-neurodiversity-accommodation-requests-during-return-to-office-transitions/",
+      "sensitivity_flag": null,
+      "id": "2026-12-14T04-05-59-04",
+      "status": "draft",
+      "char_count": 199,
+      "over_limit": false
+    },
+    {
+      "text": "Pathological Demand Avoidance names a behaviour as disorder. Persistent Drive for Autonomy names it as a nervous system wired around safety. The 'P' isn't cosmetic — it changes what you do next.",
+      "shape": "reframe",
+      "rationale": "Makes the naming debate concrete and consequential. The last sentence does the work: this isn't academic, it has practical stakes for how families, schools, and clinicians respond.",
+      "source_url": "https://researchportal.bath.ac.za/en/studentTheses/conceptualising-pathological-demand-avoidance-in-adulthood-a-mixe/",
+      "sensitivity_flag": null,
+      "id": "2026-12-14T04-05-59-05",
+      "status": "draft",
+      "char_count": 194,
+      "over_limit": false
+    },
+    {
+      "text": "Low-demand parenting isn't 'no rules.' It's changing how demands are framed, paced, and held — so chronic anxiety drops enough for a child to actually function. That's work. It looks different.",
+      "shape": "practical",
+      "rationale": "Answers the most common misconception directly, then validates the labour involved. The final two short sentences land as solidarity, not lecture.",
+      "source_url": "https://www.pdasociety.org.uk/wp-content/uploads/2025/06/Helpful-approaches-for-parents-and-carers-updated.pdf",
+      "sensitivity_flag": null,
+      "id": "2026-12-14T04-05-59-06",
+      "status": "draft",
+      "char_count": 193,
+      "over_limit": false
+    },
+    {
+      "text": "AuDHD burnout doesn't come out of nowhere. It comes out of everywhere, all at once. For years, autistic and ADHD traits mask each other — until neither system holds anymore.",
+      "shape": "validation",
+      "rationale": "Uses the hook from the briefing, then earns it with the dual-masking mechanism. The last clause names the cause, which makes the validation feel grounded rather than rhetorical.",
+      "source_url": "https://www.nationalgeographic.com/health/article/what-is-audhd-adhd-autism-overlap-adults",
+      "sensitivity_flag": null,
+      "id": "2026-12-14T04-05-59-07",
+      "status": "draft",
+      "char_count": 173,
+      "over_limit": false
+    },
+    {
+      "text": "Genuine question: what does actual support feel like to you — vs. what gets called support? Not the concept, the experience.",
+      "shape": "question",
+      "rationale": "Open, non-leading, and genuinely curious. 'Not the concept, the experience' signals that abstract advocacy answers aren't what's being asked for and invites real replies.",
+      "source_url": "https://www.pdasociety.org.uk/wp-content/uploads/2025/12/PDA-In-Our-Words-Full-Report.pdf",
+      "sensitivity_flag": "The underlying PDA Society survey documents very high rates of suicidal ideation and self-harm among adult PDAers. The post does not reference these, but replies are likely to surface distressing experiences. Consider monitoring replies closely or adding a signposting note.",
+      "id": "2026-12-14T04-05-59-08",
+      "status": "draft",
+      "char_count": 124,
+      "over_limit": false
+    },
+    {
+      "text": "If you're in autistic burnout, 'calm down' isn't the answer — it adds demand. Recovery needs weeks of reduced load, not better coping tools. The advice that helps with meltdowns actively makes burnout worse.",
+      "shape": "validation",
+      "rationale": "Validates why the standard toolkit fails, without prescribing a replacement. The most useful thing someone in burnout can hear: that the advice they've been ignoring is wrong, not them.",
+      "source_url": "https://www.unsw.edu.au/newsroom/news/2026/01/what-is-autistic-burnout-and-what-can-you-do-about-it",
+      "sensitivity_flag": null,
+      "id": "2026-12-14T04-05-59-09",
+      "status": "draft",
+      "char_count": 207,
+      "over_limit": false
+    },
+    {
+      "text": "A late autism diagnosis doesn't just name you — it unreads everything. Every 'you're too sensitive.' Every job. Every relationship. That doesn't process quickly. It's not supposed to.",
+      "shape": "micro-insight",
+      "rationale": "'Unreads everything' is the hook. The compressed list keeps it specific. The final two sentences give permission without instructing the reader how to feel or how fast to heal.",
+      "source_url": "https://mindclinic.substack.com/p/the-identity-earthquake",
+      "sensitivity_flag": "The list of losses is emotionally heavy. Confirm on a fresh read that the tone lands as recognition and solidarity, not as a catalogue of catastrophe.",
+      "id": "2026-12-14T04-05-59-10",
+      "status": "draft",
+      "char_count": 183,
+      "over_limit": false
+    },
+    {
+      "text": "If remote work gave you sensory control, reduced shutdowns, and helped you do your best work — and that environment is now gone — what do you call that? Genuinely asking.",
+      "shape": "question",
+      "rationale": "Invites the audience to name it themselves, which is more powerful than stating 'RTO is an accessibility rollback.' Pairs with post 4 for use on different days; both earn their place independently.",
+      "source_url": "https://allwork.space/2026/05/tips-hr-teams-need-to-better-support-neurodiversity-accommodation-requests-during-return-to-office-transitions/",
+      "sensitivity_flag": null,
+      "id": "2026-12-14T04-05-59-11",
+      "status": "draft",
+      "char_count": 170,
+      "over_limit": false
+    },
+    {
+      "text": "What if demand avoidance isn't pathological — it's a nervous system doing exactly what it learned to do to stay safe? The behaviour makes sense when you understand what's underneath it.",
+      "shape": "reframe",
+      "rationale": "Opens a question but delivers an answer. Pairs with post 5's language-shift angle; this one goes deeper into the protective logic, making it useful for a different audience (parents, practitioners) on a different day.",
+      "source_url": "https://researchportal.bath.ac.za/en/studentTheses/conceptualising-pathological-demand-avoidance-in-adulthood-a-mixe/",
+      "sensitivity_flag": null,
+      "id": "2026-12-14T04-05-59-12",
+      "status": "draft",
+      "char_count": 185,
+      "over_limit": false
+    }
+  ]
+}
