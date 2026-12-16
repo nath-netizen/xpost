@@ -1,0 +1,138 @@
+{
+  "run_at": "2026-12-16T06:16:35.949Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "Behavioural activation helps depression. For autistic burnout, it can pour fuel on the fire. They're not the same thing — and your body has probably known that for years.",
+      "shape": "reframe",
+      "rationale": "Lands the practical stakes of misdiagnosis in a single sharp contrast. 'Your body has probably known' validates an already-held sense that something wasn't right without prescribing any action.",
+      "source_url": "https://www.unsw.edu.au/newsroom/news/2026/01/what-is-autistic-burnout-and-what-can-you-do-about-it",
+      "sensitivity_flag": null,
+      "id": "2026-12-16T06-16-35-01",
+      "status": "draft",
+      "char_count": 170,
+      "over_limit": false
+    },
+    {
+      "text": "The clinical tell between autistic burnout and depression: loss of pleasure is central to depression but rare in burnout accounts. That distinction matters — especially if 'treatment-resistant depression' has never quite landed right.",
+      "shape": "micro-insight",
+      "rationale": "Gives readers a concrete, citable detail they can hold onto without drifting into advice. The final clause creates recognition without telling anyone what to do.",
+      "source_url": "https://embrace-autism.com/autistic-burnout-is-not-depression/",
+      "sensitivity_flag": "Names a clinical distinction that some readers may apply to themselves. The post states a fact, not a directive, so risk is low — but monitor replies for anyone treating it as a self-diagnosis prompt.",
+      "id": "2026-12-16T06-16-35-02",
+      "status": "draft",
+      "char_count": 234,
+      "over_limit": false
+    },
+    {
+      "text": "What if masking isn't the wound — but the bandage over one? New research suggests the mental health cost may come from the social anxiety underneath, not masking itself. Doesn't mean unmask. Means: address the threat.",
+      "shape": "micro-insight",
+      "rationale": "Deliberately challenges community orthodoxy with 2026 data, then immediately holds the nuance. The 'doesn't mean unmask' clause handles the likeliest misread. Productive debate is intentional here.",
+      "source_url": "https://www.psypost.org/social-anxiety-not-masking-may-drive-mental-health-struggles-in-autistic-adults/",
+      "sensitivity_flag": "Challenges the widely-held view that masking is inherently harmful. The nuance clause is load-bearing — without it the post would misrepresent the research. Intentional debate-starter; monitor for misread or flattening of the finding.",
+      "id": "2026-12-16T06-16-35-03",
+      "status": "draft",
+      "char_count": 217,
+      "over_limit": false
+    },
+    {
+      "text": "Remote work was the first time a lot of autistic and ADHD workers didn't come home and lose the whole evening to sensory recovery. RTO isn't neutral. It removes something that worked precisely because no one had to justify it.",
+      "shape": "reframe",
+      "rationale": "Anchors the RTO argument in a specific, recognisable lived experience rather than abstract disability rights framing. 'Because no one had to justify it' names the invisible-accommodation dynamic directly.",
+      "source_url": "https://inquirer.com/health/return-to-office-mandates-neurodivergent-workers-20250424.html",
+      "sensitivity_flag": null,
+      "id": "2026-12-16T06-16-35-04",
+      "status": "draft",
+      "char_count": 226,
+      "over_limit": false
+    },
+    {
+      "text": "The best accommodation many neurodivergent workers ever had wasn't requested. It wasn't even called an accommodation. It was just: being home. RTO is undoing it, and most can't say why out loud.",
+      "shape": "validation",
+      "rationale": "Validates the specific experience of benefiting from an accommodation you never formally named — and the particular silence that creates when it's removed. Different angle from post 4; this one names the wordlessness.",
+      "source_url": "https://hcamag.com/ca/specialization/diversity-inclusion/the-case-for-wfh-why-rto-mandates-risk-losing-valuable-neurodivergent-employees/510390",
+      "sensitivity_flag": null,
+      "id": "2026-12-16T06-16-35-05",
+      "status": "draft",
+      "char_count": 194,
+      "over_limit": false
+    },
+    {
+      "text": "Getting diagnosed in your 30s or 40s doesn't just bring relief. It brings grief. For the kid who wasn't supported. For the energy spent performing. For the version of your life that might have been. That grief is not ingratitude. It's real.",
+      "shape": "validation",
+      "rationale": "Names the experience the dominant late-diagnosis narrative skips entirely. The list structure mirrors how the grief actually arrives — in separate, specific waves — rather than as a vague feeling.",
+      "source_url": null,
+      "sensitivity_flag": "'30s or 40s' may inadvertently exclude people diagnosed later in life (50s, 60s, beyond). Consider 'as an adult' in a follow-up variant for broader inclusion.",
+      "id": "2026-12-16T06-16-35-06",
+      "status": "draft",
+      "char_count": 240,
+      "over_limit": false
+    },
+    {
+      "text": "The late-diagnosis narrative the world offers: 'Finally, an answer.' What it skips: the whole second chapter of grief that comes after relief. Both are real. Only one gets airtime.",
+      "shape": "reframe",
+      "rationale": "Reframes the dominant story by naming what it omits. The contrast between what's publicly offered and what the community knows does the work concisely. Pairs well with post 6 but stands alone.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-16T06-16-35-07",
+      "status": "draft",
+      "char_count": 180,
+      "over_limit": false
+    },
+    {
+      "text": "Low-demand parenting isn't giving up. It's what happens when you understand your child's nervous system isn't making a decision — it's responding to perceived threat. Research is finally catching up to what PDA families have been living.",
+      "shape": "validation",
+      "rationale": "Validates the approach while giving the neurological frame that recontextualises the behaviour. 'Finally catching up' acknowledges the community knew this before the research did without dismissing the research.",
+      "source_url": "https://www.pdasociety.org.uk/wp-content/uploads/2025/12/The-Experience-of-Mothers-of-Autistic-children-with-PDA.pdf",
+      "sensitivity_flag": "PDA is contested in some clinical and educational settings. The framing here is established within PDA advocacy but may be unfamiliar — or disputed — by readers encountering it cold. Low risk; worth having a reply ready.",
+      "id": "2026-12-16T06-16-35-08",
+      "status": "draft",
+      "char_count": 237,
+      "over_limit": false
+    },
+    {
+      "text": "If your body's 'slow down' signal is quieter than average — common for autistic people — burnout doesn't come with a warning. It just arrives. External check-ins aren't a luxury. They're a workaround for a signal you can't reliably receive.",
+      "shape": "practical",
+      "rationale": "Pairs the neurological why with an immediately usable takeaway. Framing the external check-in as 'a workaround for a signal you can't reliably receive' reframes it as an accessibility adaptation rather than a wellness trend.",
+      "source_url": "https://blog.soton.ac.uk/edpsych/2026/02/23/understanding-anxiety-in-autistic-adolescents-the-predictive-role-of-interoceptive-beliefs-and-insight-2026/",
+      "sensitivity_flag": null,
+      "id": "2026-12-16T06-16-35-09",
+      "status": "draft",
+      "char_count": 240,
+      "over_limit": false
+    },
+    {
+      "text": "'I had no idea how bad it was until I completely crashed.' For many autistic people, interoception — reading internal body signals — works differently. That isn't obliviousness. It's a genuine perceptual difference.",
+      "shape": "micro-insight",
+      "rationale": "Opens with a quote that readers recognise before naming the mechanism. 'That isn't obliviousness' directly addresses the self-blame many people carry about this pattern, which is the post's real work.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-16T06-16-35-10",
+      "status": "draft",
+      "char_count": 215,
+      "over_limit": false
+    },
+    {
+      "text": "The autism diagnosis gender gap is apparently closing — some studies now put it closer to 2:1. But autistic women still have worse mental health outcomes, more often get diagnosed mid-crisis, more misdiagnoses along the way. What would actually closing the gap look like?",
+      "shape": "question",
+      "rationale": "Holds genuine tension between a real statistical improvement and a real lived outcome gap. The question is genuine — there's no clean answer — which makes it a real conversation starter rather than a rhetorical one.",
+      "source_url": "https://sbs.com.au/news/article/autism-may-be-nearly-as-common-in-women-as-men-with-many-only-diagnosed-later-in-life/dxyfkqr32",
+      "sensitivity_flag": "Uses 'autistic women' following the research framing; some autistic people use different gender descriptors. The post reports research language, not community consensus — worth acknowledging in replies if the topic comes up.",
+      "id": "2026-12-16T06-16-35-11",
+      "status": "draft",
+      "char_count": 271,
+      "over_limit": false
+    },
+    {
+      "text": "Around 6 in 10 neurodivergent workers won't disclose at work. So when RTO pulls back accommodations, the people most harmed are mostly staying quiet. What would actually make it safe enough to ask — not in theory, but in real workplaces?",
+      "shape": "question",
+      "rationale": "Connects two separate data points into a structural insight. The final clause ('not in theory, but in real workplaces') explicitly resists the 'just be brave and disclose' answer the community correctly finds hollow.",
+      "source_url": "https://fortune.com/2024/05/15/neurodivergent-employees-arent-disclosing-their-conditions-at-work-because-they-worry-it-will-hurt-their-career/",
+      "sensitivity_flag": null,
+      "id": "2026-12-16T06-16-35-12",
+      "status": "draft",
+      "char_count": 237,
+      "over_limit": false
+    }
+  ]
+}
