@@ -1,0 +1,138 @@
+{
+  "run_at": "2026-12-17T18:12:24.528Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "Autistic burnout isn't tiredness. It's shame, identity collapse, and a drive to stop being perceived. That's a qualitatively different experience — and it deserves a different name.",
+      "shape": "validation",
+      "rationale": "Opens with a sharp correction of the most common misread of autistic burnout. Names the specific three-part cluster from 2026 research without overclaiming. Earns engagement by giving language to something widely felt but rarely articulated this precisely.",
+      "source_url": "https://www.unsw.edu.au/newsroom/news/2026/01/what-is-autistic-burnout-and-what-can-you-do-about-it",
+      "sensitivity_flag": null,
+      "id": "2026-12-17T18-12-24-01",
+      "status": "draft",
+      "char_count": 181,
+      "over_limit": false
+    },
+    {
+      "text": "The phrase researchers are now using for autistic burnout: a drive 'not to be perceived.' Not rest. Not recharge. Withdrawal from the act of being seen.",
+      "shape": "reframe",
+      "rationale": "Quotes the research framing to give it authority; the staccato rhythm of 'Not rest. Not recharge.' creates the recognition beat. Frames this as a research finding, not personal assertion.",
+      "source_url": "https://embrace-autism.com/autistic-burnout-and-not-being-perceived/",
+      "sensitivity_flag": "The phrase 'not to be perceived' is a direct research characterisation of autistic burnout, not suicidal ideation — but its phrasing could be misread by some readers outside the community. Consider whether platform context makes that risk negligible or worth softening.",
+      "id": "2026-12-17T18-12-24-02",
+      "status": "draft",
+      "char_count": 152,
+      "over_limit": false
+    },
+    {
+      "text": "If autistic burnout keeps coming back, maybe the question isn't how to recover faster. Maybe it's: what has to actually change in the environment?",
+      "shape": "question",
+      "rationale": "Reframes the entire recovery-tips genre by shifting from individual coping to structural change. The repeated 'Maybe' earns humility without undercutting the point. Opens genuine discussion without prescribing anything.",
+      "source_url": "https://www.simplypsychology.org/news/a-review-of-autistic-burnout-exhaustion-and-recovery/",
+      "sensitivity_flag": null,
+      "id": "2026-12-17T18-12-24-03",
+      "status": "draft",
+      "char_count": 146,
+      "over_limit": false
+    },
+    {
+      "text": "Late autism diagnosis doesn't hand you a new self. It hands you two selves you can't yet reconcile — the one you were, and the one you now understand you are. Relief and grief, coexisting.",
+      "shape": "validation",
+      "rationale": "Names the liminal-identity research finding in human terms without jargon. The parallel rhythm of 'the one you were / the one you now understand you are' is the recognition beat. Ends on the coexistence point, which is the actual insight from the TCD research.",
+      "source_url": "https://www.tcd.ie/tcpid/assets/docs/2024/So-Now-What-Exploring-the-Post-Diagnosis-Experiences-of-Late-Diagnosed-Women.pdf",
+      "sensitivity_flag": null,
+      "id": "2026-12-17T18-12-24-04",
+      "status": "draft",
+      "char_count": 188,
+      "over_limit": false
+    },
+    {
+      "text": "'You must be so relieved!' — the most common thing late-diagnosed autistic people hear. What it misses: diagnosis opens grief, too. For every year lived under the wrong map.",
+      "shape": "validation",
+      "rationale": "Uses the actual phrase people hear to anchor recognition immediately. 'The wrong map' is a concrete, non-clinical metaphor for a life lived without an accurate self-understanding. 'Too' preserves the relief — this is addition, not contradiction.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-17T18-12-24-05",
+      "status": "draft",
+      "char_count": 173,
+      "over_limit": false
+    },
+    {
+      "text": "The AuDHD paradox: the autistic nervous system craves routine to avoid overwhelm. The ADHD nervous system needs novelty to function. Same body. Directly opposing demands.",
+      "shape": "micro-insight",
+      "rationale": "Delivers the core tension in four short punches. 'Same body. Directly opposing demands.' is the shareable moment. Accurate to the source material — 'often' is implicit in the framing of each sentence as a tendency, not an absolute.",
+      "source_url": "https://www.psychotherapynetworker.org/article/the-audhd-paradox/",
+      "sensitivity_flag": null,
+      "id": "2026-12-17T18-12-24-06",
+      "status": "draft",
+      "char_count": 170,
+      "over_limit": false
+    },
+    {
+      "text": "More neurodivergent employees are requesting accommodations. And 72% still feel pressure to mask. Formal support and actual psychological safety are not the same thing.",
+      "shape": "reframe",
+      "rationale": "The tension between rising accommodation requests and unchanged masking rates is the real story — the post names that gap directly. Stat is from a 2026 survey of n=2,073, defensibly cited. The final sentence is the reframe that could shift how people talk about workplace inclusion.",
+      "source_url": "https://www.understood.org/en/research-and-surveys/understood-org-survey-neurodiversity-at-work-2026",
+      "sensitivity_flag": null,
+      "id": "2026-12-17T18-12-24-07",
+      "status": "draft",
+      "char_count": 168,
+      "over_limit": false
+    },
+    {
+      "text": "PDA isn't oppositional behaviour. It's a nervous system protecting itself through autonomy. When you understand the mechanism, decades of shame start to make a different kind of sense.",
+      "shape": "reframe",
+      "rationale": "Three-beat structure: wrong label → correct mechanism → emotional consequence. 'Decades of shame start to make a different kind of sense' earns emotional weight without saccharine uplift. Aimed at adult PDAers understanding themselves, not at clinicians.",
+      "source_url": "https://www.pdasociety.org.uk/?p=3418",
+      "sensitivity_flag": null,
+      "id": "2026-12-17T18-12-24-08",
+      "status": "draft",
+      "char_count": 184,
+      "over_limit": false
+    },
+    {
+      "text": "Low-demand parenting isn't permissiveness. It's reducing the ambient anxiety until a child can actually access their own regulation. That's the mechanism — not lower expectations.",
+      "shape": "practical",
+      "rationale": "Directly addresses the external criticism parents face. 'Ambient anxiety' is specific without being clinical. The clarification 'not lower expectations' preempts the most common objection and makes the post more useful for parents navigating that pressure.",
+      "source_url": "https://pdanorthamerica.org/new-research-on-parenting-pdaers-what-it-really-feels-like-and-why-low-demand-parenting-is-the-path-forward/",
+      "sensitivity_flag": null,
+      "id": "2026-12-17T18-12-24-09",
+      "status": "draft",
+      "char_count": 179,
+      "over_limit": false
+    },
+    {
+      "text": "1 in 3 autistic women received at least one psychiatric misdiagnosis before their autism was recognised. Anxiety. BPD. Depression. The autism was always there.",
+      "shape": "validation",
+      "rationale": "The list 'Anxiety. BPD. Depression.' is the recognition beat — many readers will have held one of those labels for years. 'The autism was always there' closes without blame or bitterness. Validates clinical distrust without attacking clinicians.",
+      "source_url": "https://www.simplypsychology.org/late-diagnosed-autism.html",
+      "sensitivity_flag": "The source frames these as diagnoses 'later understood as a misattribution' — the post's word 'misdiagnosis' is slightly stronger. Defensible shorthand, but worth confirming the original stat's precise wording before posting.",
+      "id": "2026-12-17T18-12-24-10",
+      "status": "draft",
+      "char_count": 159,
+      "over_limit": false
+    },
+    {
+      "text": "Body doubling isn't a productivity hack. It's external nervous-system co-regulation. Having a witness helps ADHD brains self-activate in a way willpower alone rarely does.",
+      "shape": "micro-insight",
+      "rationale": "Names the mechanism clearly — the reframe from 'hack' to 'co-regulation' is what removes the shame. 'Willpower alone rarely does' is specific and honest without overclaiming a universal truth.",
+      "source_url": "https://health.clevelandclinic.org/body-doubling-for-adhd",
+      "sensitivity_flag": null,
+      "id": "2026-12-17T18-12-24-11",
+      "status": "draft",
+      "char_count": 171,
+      "over_limit": false
+    },
+    {
+      "text": "If you need someone nearby to get started on a task — in person or on a video call — that's not a character flaw. That's your nervous system using the environment the way it needs to.",
+      "shape": "practical",
+      "rationale": "Companion to the body-doubling micro-insight — this one lands the lived experience rather than the mechanism. 'Character flaw' is the exact shame language people carry about this. Ends with an affirming reframe that is both precise and kind, with no source-dependent claim.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-17T18-12-24-12",
+      "status": "draft",
+      "char_count": 183,
+      "over_limit": false
+    }
+  ]
+}
