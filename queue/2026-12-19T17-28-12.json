@@ -1,0 +1,138 @@
+{
+  "run_at": "2026-12-19T17:28:12.355Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "'Good job!' can land as a threat for PDAers — it signals evaluation, which implies a future standard to meet. That's another demand. Appreciation ('that helped me, thank you') works differently. No rubric attached.",
+      "shape": "reframe",
+      "rationale": "Opens on the counterintuitive core claim immediately. 'No rubric attached' closes the distinction cleanly without over-explaining. Targets parents who've been told to try harder on positive reinforcement and watched it make things worse.",
+      "source_url": "https://pdanorthamerica.org/rethinking-praise-for-pdaers/",
+      "sensitivity_flag": null,
+      "id": "2026-12-19T17-28-12-01",
+      "status": "draft",
+      "char_count": 214,
+      "over_limit": false
+    },
+    {
+      "text": "Praise making a PDA kid more anxious? You're not imagining it. Praise implies a standard. Standards are demands. Some nervous systems clock that immediately.",
+      "shape": "validation",
+      "rationale": "Companion angle to post 1 but leads with validation of the parent's bafflement rather than the reframe. Staccato rhythm mirrors the logical chain: praise → standard → demand. Directly addresses parents who've been doubting themselves.",
+      "source_url": "https://pdanorthamerica.org/release-hidden-levers-of-control-including-praise/",
+      "sensitivity_flag": null,
+      "id": "2026-12-19T17-28-12-02",
+      "status": "draft",
+      "char_count": 157,
+      "over_limit": false
+    },
+    {
+      "text": "Late diagnosis is relief AND grief, arriving at the same time. Relief from years of self-blame. Grief for the life that might have looked different. Both are real and neither cancels the other out.",
+      "shape": "validation",
+      "rationale": "Names the dual-emotion experience without resolving it — that is the entire point. The final clause is the emotional payload: neither feeling is allowed to win. High resonance for late-diagnosed readers whose experience gets flattened into the 'finally got answers' narrative.",
+      "source_url": "https://psyche.co/ideas/late-autism-diagnosis-its-a-relief-but-whos-behind-the-mask",
+      "sensitivity_flag": null,
+      "id": "2026-12-19T17-28-12-03",
+      "status": "draft",
+      "char_count": 197,
+      "over_limit": false
+    },
+    {
+      "text": "The late-diagnosis story the culture tells: 'finally got answers.' The one that gets left out: 'I'm grieving who I had to be before those words existed.'",
+      "shape": "validation",
+      "rationale": "Distinct shape from post 3 — the contrast structure (culture's story vs. the suppressed one) makes the under-named experience land harder. 'Who I had to be' earns its complexity without feeling overwrought. Evergreen enough for null source.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-19T17-28-12-04",
+      "status": "draft",
+      "char_count": 153,
+      "over_limit": false
+    },
+    {
+      "text": "Self-monitoring is an executive function. Masking is self-monitoring all day. If you're exhausted without 'doing anything,' you did something — you just paid in neural overhead.",
+      "shape": "micro-insight",
+      "rationale": "Three-step logical chain, airtight. 'Neural overhead' reframes exhaustion as measurable cost rather than personal weakness. The irony quotes around 'doing anything' acknowledge the voice in the reader's own head without condescension. Quotable and practical.",
+      "source_url": "https://neurodivergentinsights.com/?p=6228",
+      "sensitivity_flag": null,
+      "id": "2026-12-19T17-28-12-05",
+      "status": "draft",
+      "char_count": 177,
+      "over_limit": false
+    },
+    {
+      "text": "For a lot of neurodivergent workers, remote work wasn't a perk — it was a de facto accommodation. RTO mandates are removing it without calling it that.",
+      "shape": "reframe",
+      "rationale": "One clean pivot: same material conditions, different legal and moral frame. 'De facto accommodation' is the precise phrase that names the situation without overclaiming. Concise enough to be highly shareable across workplace and disability communities.",
+      "source_url": "https://allwork.space/2026/05/tips-hr-teams-need-to-better-support-neurodiversity-accommodation-requests-during-return-to-office-transitions/",
+      "sensitivity_flag": null,
+      "id": "2026-12-19T17-28-12-06",
+      "status": "draft",
+      "char_count": 151,
+      "over_limit": false
+    },
+    {
+      "text": "AuDHD isn't just 'having both.' It's a specific bind: the ADHD brain craves more input while the autistic nervous system is already past capacity. Exhausted and unable to rest. Understimulated and overwhelmed. At the same time.",
+      "shape": "micro-insight",
+      "rationale": "Leads with the corrective ('not just having both') before delivering the precise paradox. The two-fragment closing mirrors the experience rhythmically. Aimed at the large AuDHD community who often find their specific experience missing from both ADHD and autism content.",
+      "source_url": "https://www.psychotherapynetworker.org/article/the-audhd-paradox/",
+      "sensitivity_flag": "Describes the AuDHD bind without a softening qualifier like 'can be' or 'for many.' Language is scoped to a named experience rather than all AuDHD people, but the declarative framing may not resonate with everyone. Monitor replies for pushback; a small wording adjustment ('can be a specific bind') resolves it if needed.",
+      "id": "2026-12-19T17-28-12-07",
+      "status": "draft",
+      "char_count": 227,
+      "over_limit": false
+    },
+    {
+      "text": "For some autistic people with a PDA profile, internal signals — hunger, fatigue — can register as demands too. The body itself becomes a source of threat. Regulation advice that starts with 'notice your body' may not help here.",
+      "shape": "micro-insight",
+      "rationale": "Well-qualified throughout ('for some,' 'can register'). The closing names precisely when standard regulation advice breaks down without dismissing that advice wholesale — which opens a conversation rather than closing one. Practical for parents, educators, and OTs.",
+      "source_url": "https://podcastaddict.com/episode/https%3A%2F%2Fepisodes.captivate.fm%2Fepisode%2Fcbf6d27c-7acd-4d9f-b511-064f2bccd46b.mp3&podcastId=7106663",
+      "sensitivity_flag": null,
+      "id": "2026-12-19T17-28-12-08",
+      "status": "draft",
+      "char_count": 227,
+      "over_limit": false
+    },
+    {
+      "text": "You can't rest your way out of an environment that exhausts you. Autistic burnout doesn't recover with a holiday — it recovers with permanent demand reduction. The break doesn't work if you return to the same conditions.",
+      "shape": "practical",
+      "rationale": "Opens with the community phrase that's already circulating, then earns it with clinical specificity. 'Permanent demand reduction' is the actionable takeaway. Challenges the self-care narrative without being harsh toward people who've tried it. Shifts responsibility toward environment.",
+      "source_url": "https://health.clevelandclinic.org/autistic-burnout",
+      "sensitivity_flag": null,
+      "id": "2026-12-19T17-28-12-09",
+      "status": "draft",
+      "char_count": 220,
+      "over_limit": false
+    },
+    {
+      "text": "Low-demand parenting isn't permissive parenting. It's a nervous-system-first strategy: reduce demands not because they don't matter, but because an overloaded system can't access cooperation until it feels safe.",
+      "shape": "reframe",
+      "rationale": "Tackles the main objection head-on in the first line. 'Nervous-system-first strategy' gives parents precise language to use in the face of family and school pushback. Avoids the defensive tone PDA parents often fall into — calm and specific rather than reactive.",
+      "source_url": "https://neurodivergentinsights.com/low-demand-parenting/",
+      "sensitivity_flag": null,
+      "id": "2026-12-19T17-28-12-10",
+      "status": "draft",
+      "char_count": 211,
+      "over_limit": false
+    },
+    {
+      "text": "If you unmasked fully — not as a goal, but as a real practical question — what would you actually change? Job? Relationship? How you spend Sundays? Genuinely asking.",
+      "shape": "question",
+      "rationale": "'Not as a goal' makes this feel honest rather than aspirational-brand. The specifics (job, relationship, Sundays) model grounded, concrete replies rather than identity-theory responses. 'Genuinely asking' lands warmth without overworking it. Designed to generate high-quality, specific replies.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-19T17-28-12-11",
+      "status": "draft",
+      "char_count": 165,
+      "over_limit": false
+    },
+    {
+      "text": "Disclosure wasn't required when remote work just existed. Now it is. For many neurodivergent workers, 'just request an adjustment' skips over the part where you have to explain a nervous system that wasn't a problem before.",
+      "shape": "reframe",
+      "rationale": "Distinct from post 6 — this one centers the disclosure burden and the specific indignity of justifying an arrangement that was already working. 'A nervous system that wasn't a problem before' captures lived experience precisely without bitterness. Draws a different audience: people frustrated by the bureaucratic ask, not just the policy itself.",
+      "source_url": "https://www.hrmagazine.co.uk/articles/return-to-office-policies-must-work-for-neurodivergent-staff",
+      "sensitivity_flag": null,
+      "id": "2026-12-19T17-28-12-12",
+      "status": "draft",
+      "char_count": 223,
+      "over_limit": false
+    }
+  ]
+}
