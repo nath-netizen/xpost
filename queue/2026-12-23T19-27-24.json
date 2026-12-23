@@ -1,0 +1,138 @@
+{
+  "run_at": "2026-12-23T19:27:24.231Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "Autistic burnout isn't laziness or depression. It's the nervous system drawing a line after too long carrying too much. Recovery looks different too — treating it like depression usually misses the mark.",
+      "shape": "reframe",
+      "rationale": "Opens with the two wrong labels autistic adults most often receive, then names the actual mechanism without overclaiming. 'Usually misses the mark' is careful hedging consistent with the UNSW phrasing that more research is still needed.",
+      "source_url": "https://www.unsw.edu.au/newsroom/news/2026/01/what-is-autistic-burnout-and-what-can-you-do-about-it",
+      "sensitivity_flag": "Could be read as discouraging someone from seeking depression treatment. The word 'usually' does real work here — do not remove it. If the account has a large clinical audience, consider adding a brief note in replies that co-occurring depression is real and worth assessing.",
+      "id": "2026-12-23T19-27-24-01",
+      "status": "draft",
+      "char_count": 203,
+      "over_limit": false
+    },
+    {
+      "text": "Calling it laziness, calling it depression — both put the fault in you. Autistic burnout is a capacity problem, not a character one.",
+      "shape": "validation",
+      "rationale": "Companion to the reframe but leads with emotional recognition rather than mechanism. Short, punchy, works standalone. Evergreen — no claim that requires a source citation.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-23T19-27-24-02",
+      "status": "draft",
+      "char_count": 132,
+      "over_limit": false
+    },
+    {
+      "text": "Autistic burnout doesn't care how much you slept if the demands haven't changed. The load has to drop — not just the obvious exertion, but the sensory friction, the masking, the constant translation.",
+      "shape": "practical",
+      "rationale": "Directly addresses the 'I rested but I'm still not better' cycle. Concrete and actionable without prescribing treatment. The three-item list at the end (sensory friction / masking / translation) uses community language, not clinical jargon.",
+      "source_url": "https://neurodivergentinsights.com/managing-burnout-with-rest-and-pleasure/",
+      "sensitivity_flag": null,
+      "id": "2026-12-23T19-27-24-03",
+      "status": "draft",
+      "char_count": 199,
+      "over_limit": false
+    },
+    {
+      "text": "Rest addresses output. Autistic burnout is an input problem. That's why coming back from time off still depleted isn't weakness — the load never actually changed.",
+      "shape": "practical",
+      "rationale": "The input/output framing is a crisp restatement of the same insight in a different register — shorter, more quotable. Pairs with the post above without repeating it.",
+      "source_url": "https://www.kelly-mahler.com/autistic-burnout-signs-symptoms-recovery/",
+      "sensitivity_flag": null,
+      "id": "2026-12-23T19-27-24-04",
+      "status": "draft",
+      "char_count": 162,
+      "over_limit": false
+    },
+    {
+      "text": "Late diagnosis brings relief and grief at the same time. Neither cancels the other. The grief is for the younger self who was just trying really hard with a map that didn't match the terrain.",
+      "shape": "validation",
+      "rationale": "Names both emotions explicitly without ranking them. The 'map that didn't match the terrain' phrase earns its length — it's precise and resonant without being sentimental. This is the kind of post that generates 'I didn't know I needed to read this' replies.",
+      "source_url": "https://psyche.co/ideas/late-autism-diagnosis-its-a-relief-but-whos-behind-the-mask",
+      "sensitivity_flag": null,
+      "id": "2026-12-23T19-27-24-05",
+      "status": "draft",
+      "char_count": 191,
+      "over_limit": false
+    },
+    {
+      "text": "Nobody warns you that late diagnosis comes with grief — not for the diagnosis, but for every year you spent convinced something was simply wrong with you.",
+      "shape": "validation",
+      "rationale": "Narrower and more personal than the companion post above. The specificity of 'convinced something was simply wrong with you' is what lands — it names the internal narrative, not just the experience. Evergreen but grounded in lived-experience sources.",
+      "source_url": "https://AmbitiousAboutAutism.org.uk/about-us/media-centre/blog/grieving-for-version-of-my-younger-self",
+      "sensitivity_flag": "'Nobody warns you' is a mild overgeneralization — some people are forewarned by community. The post reads as a personal voice observation rather than a universal claim, which is fine, but be aware a clinical or professional audience may push back on the absolute framing.",
+      "id": "2026-12-23T19-27-24-06",
+      "status": "draft",
+      "char_count": 154,
+      "over_limit": false
+    },
+    {
+      "text": "Unmasking after a late diagnosis isn't a switch you flip. It's gradual, partial, context-dependent. Not being able to 'just stop masking' isn't failure.",
+      "shape": "reframe",
+      "rationale": "Addresses the invisible expectation that newly diagnosed autistic adults should immediately and fully unmask. The three-word string (gradual, partial, context-dependent) does precise work. Ends on the validation rather than the critique, which is the right order.",
+      "source_url": "https://www.simplypsychology.org/why-unmasking-as-a-late-diagnosed-autistic-adult-is-harder-than-it-sounds.html",
+      "sensitivity_flag": null,
+      "id": "2026-12-23T19-27-24-07",
+      "status": "draft",
+      "char_count": 152,
+      "over_limit": false
+    },
+    {
+      "text": "AuDHD executive dysfunction: the autistic brain builds a meticulous plan. The ADHD brain won't start step one. You end up with an exhaustive blueprint and total paralysis.",
+      "shape": "micro-insight",
+      "rationale": "Describes a specific inner experience of AuDHD rather than a general trait. The two-sentence setup and one-sentence payoff is clean micro-insight structure. No advice given — just the naming, which is the whole point for this community.",
+      "source_url": "https://carmenauthenticallyadhd.substack.com/p/executive-dysfunction-tug-of-war",
+      "sensitivity_flag": null,
+      "id": "2026-12-23T19-27-24-08",
+      "status": "draft",
+      "char_count": 171,
+      "over_limit": false
+    },
+    {
+      "text": "'Just start' (ADHD advice) fails. 'Make a plan' (autism advice) also fails. If you're AuDHD, the plan IS the avoidance — it gets refined until no first step is possible.",
+      "shape": "micro-insight",
+      "rationale": "Companion micro-insight to the above but takes the angle from the advice-failure side, which will resonate with people who've tried both and wondered why nothing works. 'The plan IS the avoidance' is a quotable line that earns the post.",
+      "source_url": "https://www.psychotherapynetworker.org/article/the-audhd-paradox/",
+      "sensitivity_flag": null,
+      "id": "2026-12-23T19-27-24-09",
+      "status": "draft",
+      "char_count": 169,
+      "over_limit": false
+    },
+    {
+      "text": "Mask and burn out faster, or disclose and risk it. 70% of neurodivergent workers report workplace stigma; 76% say it's attached to accommodation requests. Is there actually a right call, or is the system designed so there isn't?",
+      "shape": "question",
+      "rationale": "Uses the concrete numbers to earn the question rather than manufacturing it. Ends without pretending there's an answer — which is the honest, trust-building move with this audience. The final clause names the structural problem without oversimplifying it.",
+      "source_url": "https://fortune.com/2025/05/16/70-of-neurodiverse-adults-say-theyre-facing-increased-stigma-at-work-and-the-ongoing-corporate-rollback-of-dei-programs-could-make-the-situation-worse/",
+      "sensitivity_flag": "Stats are from May 2025 — 19 months old at time of posting. They remain the most recent verified numbers in the briefing but should be refreshed if a 2026 survey becomes available before this posts. Numbers are presented as reported, not as current scientific consensus.",
+      "id": "2026-12-23T19-27-24-10",
+      "status": "draft",
+      "char_count": 228,
+      "over_limit": false
+    },
+    {
+      "text": "'Pathological Demand Avoidance' or 'Pervasive Drive for Autonomy' — the debate over what to call it is live and unresolved. Who gets to name an experience? And what does the name cost?",
+      "shape": "question",
+      "rationale": "Frames the naming debate as a question of power and language rather than taking a side — which keeps the post honest and opens substantive discussion without the studio becoming a partisan in an actively contested community conversation.",
+      "source_url": "https://breakingtheframe.substack.com/p/why-pdas-pathological-demand-avoidance",
+      "sensitivity_flag": null,
+      "id": "2026-12-23T19-27-24-11",
+      "status": "draft",
+      "char_count": 184,
+      "over_limit": false
+    },
+    {
+      "text": "Low-demand parenting isn't the absence of limits. It's a deliberate nervous-system strategy. Parents who've figured this out are doing the harder, more careful work — and getting told regularly they're just not setting boundaries.",
+      "shape": "reframe",
+      "rationale": "Leads with the clarification rather than the complaint, which keeps the post from reading as defensive. 'The harder, more careful work' validates without being saccharine. Ends on the irony — professionals misreading the sophisticated approach as the lazy one — which is both true and shareable.",
+      "source_url": "https://www.psychologytoday.com/us/blog/your-quality-of-life/202604/parenting-a-child-with-pathological-demand-avoidance",
+      "sensitivity_flag": null,
+      "id": "2026-12-23T19-27-24-12",
+      "status": "draft",
+      "char_count": 230,
+      "over_limit": false
+    }
+  ]
+}
