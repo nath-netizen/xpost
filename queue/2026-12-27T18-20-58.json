@@ -1,0 +1,138 @@
+{
+  "run_at": "2026-12-27T18:20:58.020Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "The autism gender gap is closing — not because recognition improved. Because girls who were missed for decades are now women in their 20s, finally getting answers. The gap closing is the receipt, not the fix.",
+      "shape": "reframe",
+      "rationale": "Uses the BMJ study to invert the 'progress' narrative in one move. The final line is quotable and hard to argue with. Validates late-diagnosed women without pity framing or universalizing.",
+      "source_url": "https://www.sbs.com.au/news/article/autism-may-be-nearly-as-common-in-women-as-men-with-many-only-diagnosed-later-in-life/dxyfkqr32",
+      "sensitivity_flag": null,
+      "id": "2026-12-27T18-20-58-01",
+      "status": "draft",
+      "char_count": 208,
+      "over_limit": false
+    },
+    {
+      "text": "For a lot of late-diagnosed autistic adults, burnout didn't come after the diagnosis. It came before. The crash was the reason they went looking, not a consequence of knowing.",
+      "shape": "reframe",
+      "rationale": "Reorders the common mental model (diagnosis → burnout) to match what many actually lived. 'The crash was the reason they went looking' is clean and validating without overpromising anything.",
+      "source_url": "https://www.unsw.edu.au/newsroom/news/2026/01/what-is-autistic-burnout-and-what-can-you-do-about-it",
+      "sensitivity_flag": null,
+      "id": "2026-12-27T18-20-58-02",
+      "status": "draft",
+      "char_count": 175,
+      "over_limit": false
+    },
+    {
+      "text": "ADHD executive function struggles aren't a character flaw that effort can fix. They're a mismatch between brain architecture and environments designed for someone else. The right variable to change isn't you.",
+      "shape": "reframe",
+      "rationale": "Three tight sentences do the full work: names the wrong frame, corrects it, lands on a shareable final line. No medical claims, no cure framing, no implication that everyone can easily change their environment.",
+      "source_url": "https://www.psychologytoday.com/us/blog/bridging-ethics-and-practice/202507/adhd-and-executive-function-overcoming-challenges",
+      "sensitivity_flag": null,
+      "id": "2026-12-27T18-20-58-03",
+      "status": "draft",
+      "char_count": 208,
+      "over_limit": false
+    },
+    {
+      "text": "22% of neurodivergent women who requested workplace accommodations were denied. 7% of neurotypical women. That gap isn't about effort or entitlement. It's about who the system was built around.",
+      "shape": "reframe",
+      "rationale": "Leads with specific numbers that land viscerally, then reframes the cause in one line. No speculation or moralizing — the data carries it. Defensible from the Understood.org/Harris Poll survey.",
+      "source_url": "https://www.understood.org/en/press-releases/neurodiversity-at-work-survey-reveals-persistent-stigma-and-role-for-ai-in-the-workplace",
+      "sensitivity_flag": "Figures are from an industry-commissioned Harris Poll survey, not a peer-reviewed study. The claim is defensible as stated but should not be described as clinical research if challenged.",
+      "id": "2026-12-27T18-20-58-04",
+      "status": "draft",
+      "char_count": 193,
+      "over_limit": false
+    },
+    {
+      "text": "Late autism diagnosis isn't just relief. For many people it's also grief — for the younger self who didn't get support, and for the mask that worked so completely it hid your own face from you.",
+      "shape": "validation",
+      "rationale": "Names the grief the public narrative skips. 'Hid your own face from you' is specific and resonant without being dramatic. 'For many people' correctly avoids universalizing the experience.",
+      "source_url": "https://psyche.co/ideas/late-autism-diagnosis-its-a-relief-but-whos-behind-the-mask",
+      "sensitivity_flag": null,
+      "id": "2026-12-27T18-20-58-05",
+      "status": "draft",
+      "char_count": 193,
+      "over_limit": false
+    },
+    {
+      "text": "If you've spent years feeling half-right in ADHD spaces and half-right in autistic ones, that's not you missing something. That might just be the AuDHD experience before you had a word for it.",
+      "shape": "validation",
+      "rationale": "'Half-right in both spaces' is the most recognizable phrase from AuDHD community accounts. 'That's not you missing something' reframes years of partial belonging as a naming gap, not a personal failure. Well-hedged with 'might just be'.",
+      "source_url": "https://www.nationalgeographic.com/health/article/what-is-audhd-adhd-autism-overlap-adults",
+      "sensitivity_flag": null,
+      "id": "2026-12-27T18-20-58-06",
+      "status": "draft",
+      "char_count": 192,
+      "over_limit": false
+    },
+    {
+      "text": "If you got your autism diagnosis after a crisis, you weren't failing before it. You were navigating without a map. The crash wasn't the problem — it was the first time the map appeared.",
+      "shape": "validation",
+      "rationale": "Speaks directly to the burnout-first, diagnosis-second experience. The map metaphor is clean and doesn't reach for inspiration. No implication that everyone should seek or receive a diagnosis.",
+      "source_url": "https://embrace-autism.com/the-rise-of-late-autism-diagnoses/",
+      "sensitivity_flag": null,
+      "id": "2026-12-27T18-20-58-07",
+      "status": "draft",
+      "char_count": 185,
+      "over_limit": false
+    },
+    {
+      "text": "For some PDA kids, praise backfires. Not because they don't care — because praise raises an implicit bar: do this again, do it better. Neutral acknowledgement often lands easier than a reward.",
+      "shape": "micro-insight",
+      "rationale": "The 'praise is a demand' insight is counterintuitive but clicks immediately. 'Some' and 'often' appropriately hedge a finding from small qualitative research. Useful to parents and to PDA adults reflecting on their own childhood reactions.",
+      "source_url": "https://www.psychologytoday.com/us/blog/your-quality-of-life/202604/parenting-a-child-with-pathological-demand-avoidance",
+      "sensitivity_flag": "Drawn from a small qualitative study of mothers; hedging is in place but this is not a large-scale finding. Should not be framed as universal or prescriptive.",
+      "id": "2026-12-27T18-20-58-08",
+      "status": "draft",
+      "char_count": 192,
+      "over_limit": false
+    },
+    {
+      "text": "Masking can run deep enough that you end up hiding from yourself, not just others. That's not weakness. It's what happens when a strategy operates unsupported for long enough.",
+      "shape": "micro-insight",
+      "rationale": "Isolates the most unexpected detail from the Psyche essay — self-deception via masking — and immediately reframes it as a structural outcome rather than a character flaw. Tight, self-contained, no pity.",
+      "source_url": "https://psyche.co/ideas/late-autism-diagnosis-its-a-relief-but-whos-behind-the-mask",
+      "sensitivity_flag": null,
+      "id": "2026-12-27T18-20-58-09",
+      "status": "draft",
+      "char_count": 175,
+      "over_limit": false
+    },
+    {
+      "text": "Before you try harder on executive function, ask what in your environment you can change instead. Externalize the structure. The goal is less friction, not more willpower.",
+      "shape": "practical",
+      "rationale": "Delivers the EF reframe as a concrete instruction in three short sentences. No jargon, no claim that this solves everything. Actionable without being prescriptive or implying a universal fix for ADHD.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-27T18-20-58-10",
+      "status": "draft",
+      "char_count": 171,
+      "over_limit": false
+    },
+    {
+      "text": "\"Pathological Demand Avoidance\" medicalizes a nervous-system response. \"Pervasive Drive for Autonomy\" can be too soft to get school support. Both names carry real costs. Which do you use — and why?",
+      "shape": "question",
+      "rationale": "Maps genuine disagreement without taking sides, which invites substantive replies over dunks. 'Both names carry real costs' is a fair framing of the actual debate rather than manufactured conflict. Opens the conversation honestly.",
+      "source_url": "https://breakingtheframe.substack.com/p/why-pdas-pathological-demand-avoidance",
+      "sensitivity_flag": null,
+      "id": "2026-12-27T18-20-58-11",
+      "status": "draft",
+      "char_count": 197,
+      "over_limit": false
+    },
+    {
+      "text": "70% of neurodivergent workers fear disclosure will hurt them at work — and that number has risen since 2024. What would actually make disclosure feel safe enough to try?",
+      "shape": "question",
+      "rationale": "Leads with the data point to ground the question, then hands the floor to the audience. The question is genuine and low-demand — no call-to-action energy. Expected to generate varied, substantive answers from people at different stages.",
+      "source_url": "https://www.understood.org/en/press-releases/neurodiversity-at-work-survey-reveals-persistent-stigma-and-role-for-ai-in-the-workplace",
+      "sensitivity_flag": null,
+      "id": "2026-12-27T18-20-58-12",
+      "status": "draft",
+      "char_count": 169,
+      "over_limit": false
+    }
+  ]
+}
