@@ -1,0 +1,138 @@
+{
+  "run_at": "2026-12-31T20:22:47.379Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "Autistic burnout looks like depression. It acts like depression. But it has different causes — cumulative masking, demand overload — and needs a different recovery. Calling it depression misses the actual problem.",
+      "shape": "reframe",
+      "rationale": "Opens by meeting readers where they are (the depression comparison) then earns the reframe with specific causal language drawn from current research — mechanics, not just assertion.",
+      "source_url": "https://www.unsw.edu.au/newsroom/news/2026/01/what-is-autistic-burnout-and-what-can-you-do-about-it",
+      "sensitivity_flag": "Uses 'needs a different recovery' — directional rather than prescriptive, and defensible from the UNSW source, but monitor for readers who interpret it as treatment guidance.",
+      "id": "2026-12-31T20-22-47-01",
+      "status": "draft",
+      "char_count": 213,
+      "over_limit": false
+    },
+    {
+      "text": "Nobody warns you that a late autism diagnosis often hits grief before relief. Grief for the years spent confused. For the life lived without the right frame. That's not a detour — it's part of the work.",
+      "shape": "validation",
+      "rationale": "'Often' guards against universalising; 'not a detour — it's part of the work' reframes grief as legitimate process rather than a step to skip, which is exactly what late-diagnosed readers need named.",
+      "source_url": "https://psyche.co/ideas/late-autism-diagnosis-its-a-relief-but-whos-behind-the-mask",
+      "sensitivity_flag": "Grief experience varies; some late-diagnosed people lead with relief. 'Often' is doing important work here — do not remove it in editing.",
+      "id": "2026-12-31T20-22-47-02",
+      "status": "draft",
+      "char_count": 202,
+      "over_limit": false
+    },
+    {
+      "text": "If you've spent years masking: when you try to picture the 'real you,' is that image clear — or does that feel like the scariest part?",
+      "shape": "question",
+      "rationale": "Open-ended enough to invite the full range — those with a clear self-image, those mid-process, those who aren't sure they want to unmask at all. No right answer; a genuine conversation starter.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-31T20-22-47-03",
+      "status": "draft",
+      "char_count": 134,
+      "over_limit": false
+    },
+    {
+      "text": "PDA doesn't stand for 'pathological demand avoidance' in the community anymore. It stands for 'persistent drive for autonomy.' That shift in language changes what's possible — for families, and for self-understanding.",
+      "shape": "reframe",
+      "rationale": "The terminology shift is itself the content — no overclaim needed. Names a live debate the community is already in and gives readers a usable frame they can apply immediately.",
+      "source_url": "https://www.thetransmitter.org/spectrum/pathological-demand-avoidance-in-autism-explained/",
+      "sensitivity_flag": "PDA remains outside the DSM and unevenly recognised clinically. Post reflects community usage accurately; clinicians may still use the older term. No overclaim is made.",
+      "id": "2026-12-31T20-22-47-04",
+      "status": "draft",
+      "char_count": 217,
+      "over_limit": false
+    },
+    {
+      "text": "AuDHD often means masking twice — once to pass as non-autistic, once to pass in ADHD spaces too. 27% of AuDHD adults name this double mask. Two communities. Half-fitting in both.",
+      "shape": "micro-insight",
+      "rationale": "Specific number anchors a widely-felt but rarely quantified experience. 'Two communities. Half-fitting in both.' earns its ending with economy and precision.",
+      "source_url": "https://www.vanderbilt.edu/autismandinnovation/audhd-the-hidden-dynamics-of-a-dual-diagnosis/",
+      "sensitivity_flag": "27% is from survey work of self-identified AuDHD adults, not a clinical sample. Defensible as stated but should not be cited as epidemiological prevalence data.",
+      "id": "2026-12-31T20-22-47-05",
+      "status": "draft",
+      "char_count": 178,
+      "over_limit": false
+    },
+    {
+      "text": "70% of neurodivergent employees don't know what accommodations they're entitled to at work. That's not on you — it's a systemic gap. Quiet space, written instructions, flexible deadlines: these are legitimate asks.",
+      "shape": "practical",
+      "rationale": "Stat is striking and sourced; pivoting to concrete examples converts a grievance into something actionable, which is what practical posts need to earn their keep.",
+      "source_url": "https://www.understood.org/en/research-and-surveys/understood-org-survey-neurodiversity-at-work-2026",
+      "sensitivity_flag": "'Legitimate asks' implies legal entitlement, which varies by jurisdiction. Covered under ADA (US) and Equality Act (UK) but framing is not globally universal — flag for region-specific audiences.",
+      "id": "2026-12-31T20-22-47-06",
+      "status": "draft",
+      "char_count": 214,
+      "over_limit": false
+    },
+    {
+      "text": "If you spent years being treated for depression that never quite fit — the research is now naming why. Autistic burnout has different roots. You weren't imagining the mismatch.",
+      "shape": "validation",
+      "rationale": "Meets readers already on the far side of misdiagnosis. 'You weren't imagining the mismatch' is specific and earned by the research backing — not a platitude.",
+      "source_url": "https://www.unsw.edu.au/newsroom/news/2026/01/what-is-autistic-burnout-and-what-can-you-do-about-it",
+      "sensitivity_flag": null,
+      "id": "2026-12-31T20-22-47-07",
+      "status": "draft",
+      "char_count": 176,
+      "over_limit": false
+    },
+    {
+      "text": "'Regulation' implies something is broken and needs correcting. 'Restoration' asks what a nervous system needs to return to itself. One is a demand. The other is an invitation.",
+      "shape": "micro-insight",
+      "rationale": "Single crystalline reframe — works as a screenshot quote. Ends on 'invitation,' which is warm without being saccharine. The claim is linguistic, not clinical, so it needs no heavier sourcing.",
+      "source_url": null,
+      "sensitivity_flag": "This framing reflects community and practitioner consensus, not clinical trial evidence. Defensible as a philosophical/linguistic reframe; would not hold up as a clinical claim if challenged.",
+      "id": "2026-12-31T20-22-47-08",
+      "status": "draft",
+      "char_count": 175,
+      "over_limit": false
+    },
+    {
+      "text": "Low-demand parenting isn't permissive. It's recognising that some nervous systems experience demands as threats — and working with that reality instead of against it. Different approach. Same goal.",
+      "shape": "reframe",
+      "rationale": "Pre-empts the most common misreading ('you're just not setting limits') then reframes in nervous-system terms. Lands as relief and permission simultaneously for exhausted PDA parents.",
+      "source_url": "https://pdanorthamerica.org/new-research-on-parenting-pdaers-what-it-really-feels-like-and-why-low-demand-parenting-is-the-path-forward/",
+      "sensitivity_flag": "Research base is thin — the Jan 2025 study is first-of-its-kind and described as anecdotal in the briefing. Post uses 'recognising' rather than 'proven,' which is accurate to the evidence. Flag if audience asks for citations.",
+      "id": "2026-12-31T20-22-47-09",
+      "status": "draft",
+      "char_count": 197,
+      "over_limit": false
+    },
+    {
+      "text": "22% of neurodivergent women who requested workplace accommodations were denied — versus 7% of neurotypical women. That gap isn't random. Know what you're entitled to before the conversation starts.",
+      "shape": "practical",
+      "rationale": "Gender stat makes the abstract intersectional and concrete — the contrast earns attention without outrage-baiting. Closes on empowerment rather than grievance.",
+      "source_url": "https://www.understood.org/en/research-and-surveys/understood-org-survey-neurodiversity-at-work-2026",
+      "sensitivity_flag": "'Know what you're entitled to' is mild empowerment framing, not legal advice. Stats are from Understood.org's 2026 survey — credible source for this claim.",
+      "id": "2026-12-31T20-22-47-10",
+      "status": "draft",
+      "char_count": 197,
+      "over_limit": false
+    },
+    {
+      "text": "Getting a late diagnosis doesn't mean you get to feel relief and immediately move forward. The grief — for the childhood spent misunderstood, the years spent masked — is real. It takes time. That's not failure.",
+      "shape": "validation",
+      "rationale": "Companion to the earlier grief post but closes differently — explicit permission not to rush. 'That's not failure' lands as the sentence someone needed to read today.",
+      "source_url": "https://mindclinic.substack.com/p/the-identity-earthquake",
+      "sensitivity_flag": "Second-person conditional keeps this from universalising — 'the childhood spent misunderstood' applies to many but not all late-diagnosed experiences. No overclaim present.",
+      "id": "2026-12-31T20-22-47-11",
+      "status": "draft",
+      "char_count": 210,
+      "over_limit": false
+    },
+    {
+      "text": "AuDHD people: did you ever feel half-at-home in ADHD spaces and half-at-home in autistic spaces — close but never quite right in either? Curious how widespread that actually is.",
+      "shape": "question",
+      "rationale": "Invites the AuDHD community to self-report without making claims on their behalf — opens genuine dialogue rather than a performance of it. 'Actually' adds conversational register without padding.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2026-12-31T20-22-47-12",
+      "status": "draft",
+      "char_count": 177,
+      "over_limit": false
+    }
+  ]
+}
