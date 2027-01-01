@@ -1,0 +1,138 @@
+{
+  "run_at": "2027-01-01T20:40:23.400Z",
+  "model": "claude-sonnet-4-6",
+  "items": [
+    {
+      "text": "Autistic burnout doesn't mean you need more rest. It means your life is currently asking more than your nervous system can give. Rest is a patch. Reducing demands is the repair.",
+      "shape": "reframe",
+      "rationale": "The briefing's anchor angle, executed as a clean three-beat reframe. The patch/repair distinction names the structural problem without jargon. Cuts directly against 'just rest more' without moralizing at the reader.",
+      "source_url": "https://embrace-autism.com/why-rest-alone-may-not-help-autistic-burnout/",
+      "sensitivity_flag": null,
+      "id": "2027-01-01T20-40-23-01",
+      "status": "draft",
+      "char_count": 177,
+      "over_limit": false
+    },
+    {
+      "text": "The problem isn't that you didn't disclose correctly. It's that disclosure shouldn't be the only path to support — and the evidence shows it often leads nowhere anyway.",
+      "shape": "reframe",
+      "rationale": "Reframes a personal failure narrative as structural failure. 'The evidence shows' is directly defensible from the Frontiers 2025 study on disclosure outcomes. Gives community members language to push back on 'just tell your manager' framing.",
+      "source_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1547877/epub",
+      "sensitivity_flag": null,
+      "id": "2027-01-01T20-40-23-02",
+      "status": "draft",
+      "char_count": 168,
+      "over_limit": false
+    },
+    {
+      "text": "Does 'Pervasive Drive for Autonomy' feel more accurate to you than 'Pathological Demand Avoidance' — or does neither name quite land? Curious what the actual experience feels like from inside it.",
+      "shape": "question",
+      "rationale": "Opens a genuine community debate without staking a position. Uses both names without endorsing either. Invites experiential input rather than abstract argument. Self-contained — no thread bait or manufactured cliffhanger.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2027-01-01T20-40-23-03",
+      "status": "draft",
+      "char_count": 195,
+      "over_limit": false
+    },
+    {
+      "text": "AuDHD can feel like being your own worst clash of needs: the part that needs routine keeps getting overridden by the part that can't stick to one. Both parts are real. Neither is broken.",
+      "shape": "validation",
+      "rationale": "Names the specific internal contradiction AuDHD people report but rarely see named precisely. Ends on affirmation without saccharine. Draws on the Psychotherapy Networker Sept/Oct 2026 framing of competing operating systems.",
+      "source_url": "https://www.psychotherapynetworker.org/article/the-audhd-paradox/",
+      "sensitivity_flag": null,
+      "id": "2027-01-01T20-40-23-04",
+      "status": "draft",
+      "char_count": 186,
+      "over_limit": false
+    },
+    {
+      "text": "A late autism diagnosis doesn't just change how you see yourself now. It changes how you read every version of yourself that came before. That retroactive rewrite is a lot to carry.",
+      "shape": "validation",
+      "rationale": "Centres the grief dimension of late diagnosis that the dominant 'it's a relief' narrative undersells. Speaks to an experience without claiming it's universal. 'Retroactive rewrite' is precise and earns its place.",
+      "source_url": "https://psyche.co/ideas/late-autism-diagnosis-its-a-relief-but-whos-behind-the-mask",
+      "sensitivity_flag": null,
+      "id": "2027-01-01T20-40-23-05",
+      "status": "draft",
+      "char_count": 181,
+      "over_limit": false
+    },
+    {
+      "text": "Low-demand parenting doesn't mean no demands. It means not adding demands to an already-flooded nervous system. The structure is still there — it's the timing that shifts.",
+      "shape": "practical",
+      "rationale": "Answers the most common objection ('you're letting them run wild') in two sentences. Gives parents concrete language for skeptical family members and educators. 'Flooded nervous system' is accessible without being clinical.",
+      "source_url": "https://www.psychologytoday.com/us/blog/your-quality-of-life/202604/parenting-a-child-with-pathological-demand-avoidance",
+      "sensitivity_flag": null,
+      "id": "2027-01-01T20-40-23-06",
+      "status": "draft",
+      "char_count": 171,
+      "over_limit": false
+    },
+    {
+      "text": "Masking wasn't you being fake. It was you doing the only thing that kept you safe in environments that weren't designed for you. The problem was never the strategy — it was the necessity.",
+      "shape": "micro-insight",
+      "rationale": "Three-beat structure: names the shame, reframes the action, lands the structural critique. Cuts against internalised guilt about masking common in late-diagnosed autistic adults. Research-backed and evergreen.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2027-01-01T20-40-23-07",
+      "status": "draft",
+      "char_count": 187,
+      "over_limit": false
+    },
+    {
+      "text": "If you're an autistic or ADHD parent raising a child with a PDA profile, every bad day isn't a parenting failure. It's two nervous systems that both need low demand, in the same house, trying to co-regulate. That's genuinely, structurally hard.",
+      "shape": "validation",
+      "rationale": "Names a wildly under-served intersection. 'Two nervous systems... co-regulate' shifts the frame from individual failure to structural load. At 243 characters it runs slightly long, but the full logic earns it — trimming loses the point.",
+      "source_url": "https://www.pdasociety.org.uk/wp-content/uploads/2025/12/The-Experience-of-Mothers-of-Autistic-children-with-PDA.pdf",
+      "sensitivity_flag": null,
+      "id": "2027-01-01T20-40-23-08",
+      "status": "draft",
+      "char_count": 244,
+      "over_limit": false
+    },
+    {
+      "text": "The vacation didn't fix the burnout. When the same demands came back, so did everything else. That's not a relapse. That's information about where the problem actually lives.",
+      "shape": "micro-insight",
+      "rationale": "Companion to post 1 but more narrative and punchy — covers the same burnout angle with a different entry point. 'That's information' reframes recurrence as signal rather than failure, without prescribing action.",
+      "source_url": "https://embrace-autism.com/why-rest-alone-may-not-help-autistic-burnout/",
+      "sensitivity_flag": null,
+      "id": "2027-01-01T20-40-23-09",
+      "status": "draft",
+      "char_count": 174,
+      "over_limit": false
+    },
+    {
+      "text": "You disclosed. Nothing changed. That's not on you — that's a broken system producing a predictable outcome. Research backs this now. The problem was never how you asked.",
+      "shape": "validation",
+      "rationale": "Staccato opening mirrors the flat affect of disappointment. 'Predictable outcome' and 'research backs this' are both true and give the post weight without overclaiming. Different register from the reframe in post 2 — this one sits with the feeling first.",
+      "source_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1547877/epub",
+      "sensitivity_flag": null,
+      "id": "2027-01-01T20-40-23-10",
+      "status": "draft",
+      "char_count": 169,
+      "over_limit": false
+    },
+    {
+      "text": "What was the first memory you reread differently after your diagnosis? The one where it finally made sense why everything felt so much harder than it apparently looked.",
+      "shape": "question",
+      "rationale": "Invites late-diagnosed people to share specific memories rather than abstract reflections. The specificity ('first memory') produces more genuine replies than open-ended 'how did diagnosis feel' questions.",
+      "source_url": null,
+      "sensitivity_flag": "Assumes reader already has a diagnosis — not a prompt to self-diagnose. 'Felt so much harder than it apparently looked' speaks to a lived experience, not a diagnostic criterion. Cleared.",
+      "id": "2027-01-01T20-40-23-11",
+      "status": "draft",
+      "char_count": 168,
+      "over_limit": false
+    },
+    {
+      "text": "Calling it 'masking' frames it as deception. It was adaptive intelligence under sustained social pressure. The adaptation had real costs — but the choice, when there was one, was never wrong.",
+      "shape": "reframe",
+      "rationale": "Different angle on masking than post 7 — starts with the word itself and challenges its implicit framing. 'Adaptive intelligence' reframes the same behavior through a competence lens. 'When there was one' acknowledges that choice wasn't always present, which prevents oversimplification.",
+      "source_url": null,
+      "sensitivity_flag": null,
+      "id": "2027-01-01T20-40-23-12",
+      "status": "draft",
+      "char_count": 191,
+      "over_limit": false
+    }
+  ]
+}
